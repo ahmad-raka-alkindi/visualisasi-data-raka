@@ -1,0 +1,16 @@
+ingredient_id,ingredient_name,unit,unit_cost
+ING01,Daging Sapi,kg,135000
+ING02,Ayam,kg,38000
+ING03,Tunjang,kg,70000
+ING04,Ikan,kg,45000
+ING05,Telur,butir,2200
+ING06,Kentang,kg,16000
+ING07,Cabai Merah,kg,55000
+ING08,Santan,liter,22000
+ING09,Beras,kg,14000
+ING10,Bumbu Dasar,kg,40000
+ING11,Teh,kg,60000
+ING12,Kopi,kg,90000
+ING13,Gula,kg,17000
+ING14,Minyak Goreng,liter,18000
+ING15,Jeruk Nipis,kg,25000

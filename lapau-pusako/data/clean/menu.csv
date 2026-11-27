@@ -1,0 +1,12 @@
+menu_id,menu_name,category,price,station
+M01,Rendang Daging,Makanan Utama,28000,Kuah
+M02,Ayam Pop,Makanan Utama,25000,Goreng
+M03,Dendeng Balado,Makanan Utama,27000,Grill
+M04,Gulai Tunjang,Makanan Utama,30000,Kuah
+M05,Ikan Asam Padeh,Makanan Utama,25000,Goreng
+M06,Ayam Gulai,Makanan Utama,23000,Kuah
+M07,Telur Dadar Padang,Lauk Pendamping,12000,Goreng
+M08,Perkedel Kentang,Lauk Pendamping,8000,Goreng
+M09,Teh Talua,Minuman,15000,Bar
+M10,Es Teh Manis,Minuman,6000,Bar
+M11,Kopi Talua,Minuman,15000,Bar

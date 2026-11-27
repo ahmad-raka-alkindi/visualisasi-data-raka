@@ -1,0 +1,1625 @@
+feedback_id,order_id,rating,review_text
+FB0001,ORD02408,5.0,Gulai tunjang kental dan lezat
+FB0002,ORD01476,4.0,Suasana tradisional yang bersih dan nyaman
+FB0003,ORD02565,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0004,ORD01642,5.0,"Teh talua favorit, wajib coba"
+FB0005,ORD00989,4.0,Makanan datang cepat dan masih panas
+FB0006,ORD02928,5.0,"Teh talua favorit, wajib coba"
+FB0007,ORD01610,4.0,Suasana tradisional yang bersih dan nyaman
+FB0008,ORD00683,4.0,"Teh talua favorit, wajib coba"
+FB0009,ORD00336,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0010,ORD03177,5.0,Rendangnya empuk dan bumbunya meresap
+FB0011,ORD01791,5.0,"Teh talua favorit, wajib coba"
+FB0012,ORD01832,5.0,Kopi talua enak dan hangat
+FB0013,ORD03416,4.0,Suasana tradisional yang bersih dan nyaman
+FB0014,ORD01903,4.0,Makanan datang cepat dan masih panas
+FB0015,ORD01931,5.0,"Teh talua favorit, wajib coba"
+FB0016,ORD02415,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0017,ORD01637,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0018,ORD01995,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0019,ORD00038,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0020,ORD03051,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0021,ORD01749,4.0,Kopi talua enak dan hangat
+FB0022,ORD02870,4.0,Gulai tunjang kental dan lezat
+FB0023,ORD03037,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0024,ORD02503,5.0,Gulai tunjang kental dan lezat
+FB0025,ORD02406,4.0,Kopi talua enak dan hangat
+FB0026,ORD00017,5.0,Gulai tunjang kental dan lezat
+FB0027,ORD00434,4.0,Gulai tunjang kental dan lezat
+FB0028,ORD02154,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0029,ORD02120,4.0,Makanan datang cepat dan masih panas
+FB0030,ORD02985,5.0,Makanan datang cepat dan masih panas
+FB0031,ORD01673,4.0,Kopi talua enak dan hangat
+FB0032,ORD02718,5.0,Rendangnya empuk dan bumbunya meresap
+FB0033,ORD00550,4.0,"Teh talua favorit, wajib coba"
+FB0034,ORD01741,4.0,"Teh talua favorit, wajib coba"
+FB0035,ORD00330,5.0,Porsi pas dan harga terjangkau
+FB0036,ORD00429,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0037,ORD01784,,Ayam pop-nya gurih dan sambalnya mantap
+FB0038,ORD01887,4.0,Makanan datang cepat dan masih panas
+FB0039,ORD03751,5.0,Porsi pas dan harga terjangkau
+FB0040,ORD02058,,"Tidak buruk, mungkin kembali lagi"
+FB0041,ORD02356,5.0,Rendangnya empuk dan bumbunya meresap
+FB0042,ORD02588,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0043,ORD01332,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0044,ORD02184,5.0,Porsi pas dan harga terjangkau
+FB0045,ORD03444,3.0,Cukup enak tapi tempat agak ramai
+FB0046,ORD00230,4.0,Porsi pas dan harga terjangkau
+FB0047,ORD03120,4.0,Porsi pas dan harga terjangkau
+FB0048,ORD02946,5.0,Rendangnya empuk dan bumbunya meresap
+FB0049,ORD01452,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0050,ORD01517,4.0,Suasana tradisional yang bersih dan nyaman
+FB0051,ORD03325,4.0,"Teh talua favorit, wajib coba"
+FB0052,ORD02628,4.0,"Teh talua favorit, wajib coba"
+FB0053,ORD00337,5.0,Makanan datang cepat dan masih panas
+FB0054,ORD02765,4.0,Gulai tunjang kental dan lezat
+FB0055,ORD01506,3.0,Cukup enak tapi tempat agak ramai
+FB0056,ORD00194,5.0,"Teh talua favorit, wajib coba"
+FB0057,ORD02544,5.0,Gulai tunjang kental dan lezat
+FB0058,ORD00482,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0059,ORD01669,5.0,Makanan datang cepat dan masih panas
+FB0060,ORD01202,5.0,Rendangnya empuk dan bumbunya meresap
+FB0061,ORD03640,5.0,Porsi pas dan harga terjangkau
+FB0062,ORD00966,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0063,ORD01139,5.0,Makanan datang cepat dan masih panas
+FB0064,ORD03415,4.0,Suasana tradisional yang bersih dan nyaman
+FB0065,ORD02669,4.0,Porsi pas dan harga terjangkau
+FB0066,ORD02264,4.0,Makanan datang cepat dan masih panas
+FB0067,ORD01792,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0068,ORD01320,5.0,Makanan datang cepat dan masih panas
+FB0069,ORD01474,5.0,Gulai tunjang kental dan lezat
+FB0070,ORD00312,4.0,Rendangnya empuk dan bumbunya meresap
+FB0071,ORD02617,5.0,Makanan datang cepat dan masih panas
+FB0072,ORD01943,3.0,"Rasa oke, pelayanan biasa saja"
+FB0073,ORD01190,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0074,ORD03770,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0075,ORD02904,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0076,ORD01976,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0077,ORD02734,5.0,Porsi pas dan harga terjangkau
+FB0078,ORD03475,,Makanan datang cepat dan masih panas
+FB0079,ORD02914,,Pelayanan ramah dan tempatnya nyaman
+FB0080,ORD03987,4.0,Gulai tunjang kental dan lezat
+FB0081,ORD03474,4.0,Kopi talua enak dan hangat
+FB0082,ORD02340,5.0,Kopi talua enak dan hangat
+FB0083,ORD03895,5.0,"Teh talua favorit, wajib coba"
+FB0084,ORD03016,4.0,Rendangnya empuk dan bumbunya meresap
+FB0085,ORD00860,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0086,ORD03999,5.0,Porsi pas dan harga terjangkau
+FB0087,ORD03792,4.0,Gulai tunjang kental dan lezat
+FB0088,ORD00985,4.0,"Teh talua favorit, wajib coba"
+FB0089,ORD03117,4.0,"Teh talua favorit, wajib coba"
+FB0090,ORD02063,3.0,"Rasa oke, pelayanan biasa saja"
+FB0091,ORD02018,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0092,ORD01104,5.0,Gulai tunjang kental dan lezat
+FB0093,ORD00206,5.0,Kopi talua enak dan hangat
+FB0094,ORD03153,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0095,ORD00847,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0096,ORD00532,3.0,Cukup enak tapi tempat agak ramai
+FB0097,ORD02116,4.0,Gulai tunjang kental dan lezat
+FB0098,ORD03723,4.0,Kopi talua enak dan hangat
+FB0099,ORD03657,5.0,Gulai tunjang kental dan lezat
+FB0100,ORD02179,4.0,Gulai tunjang kental dan lezat
+FB0101,ORD02712,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0102,ORD01941,5.0,"Teh talua favorit, wajib coba"
+FB0103,ORD00484,4.0,Porsi pas dan harga terjangkau
+FB0104,ORD01125,4.0,Kopi talua enak dan hangat
+FB0105,ORD00158,5.0,"Teh talua favorit, wajib coba"
+FB0106,ORD02826,5.0,"Teh talua favorit, wajib coba"
+FB0107,ORD00077,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0108,ORD01682,4.0,Makanan datang cepat dan masih panas
+FB0109,ORD01805,4.0,Kopi talua enak dan hangat
+FB0110,ORD02539,4.0,Makanan datang cepat dan masih panas
+FB0111,ORD01108,5.0,Gulai tunjang kental dan lezat
+FB0112,ORD03787,5.0,"Teh talua favorit, wajib coba"
+FB0113,ORD03725,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0114,ORD02550,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0115,ORD03936,4.0,Suasana tradisional yang bersih dan nyaman
+FB0116,ORD02761,3.0,"Lumayan, rasanya standar"
+FB0117,ORD03247,3.0,"Rasa oke, pelayanan biasa saja"
+FB0118,ORD03740,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0119,ORD01677,5.0,Makanan datang cepat dan masih panas
+FB0120,ORD00333,5.0,Kopi talua enak dan hangat
+FB0121,ORD01400,4.0,"Teh talua favorit, wajib coba"
+FB0122,ORD02977,4.0,Gulai tunjang kental dan lezat
+FB0123,ORD00476,5.0,Porsi pas dan harga terjangkau
+FB0124,ORD00433,4.0,Rendangnya empuk dan bumbunya meresap
+FB0125,ORD00189,5.0,Kopi talua enak dan hangat
+FB0126,ORD02773,5.0,Kopi talua enak dan hangat
+FB0127,ORD03191,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0128,ORD00561,4.0,Suasana tradisional yang bersih dan nyaman
+FB0129,ORD02832,5.0,Suasana tradisional yang bersih dan nyaman
+FB0130,ORD00101,5.0,Suasana tradisional yang bersih dan nyaman
+FB0131,ORD02433,5.0,"Teh talua favorit, wajib coba"
+FB0132,ORD03866,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0133,ORD02367,5.0,Kopi talua enak dan hangat
+FB0134,ORD01487,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0135,ORD03198,5.0,Suasana tradisional yang bersih dan nyaman
+FB0136,ORD03155,3.0,"Lumayan, rasanya standar"
+FB0137,ORD00221,5.0,Suasana tradisional yang bersih dan nyaman
+FB0138,ORD01709,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0139,ORD01101,5.0,Rendangnya empuk dan bumbunya meresap
+FB0140,ORD01260,3.0,"Lumayan, rasanya standar"
+FB0141,ORD03994,5.0,Suasana tradisional yang bersih dan nyaman
+FB0142,ORD00836,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0143,ORD03861,4.0,Kopi talua enak dan hangat
+FB0144,ORD03409,3.0,"Rasa oke, pelayanan biasa saja"
+FB0145,ORD02325,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0146,ORD02389,4.0,Suasana tradisional yang bersih dan nyaman
+FB0147,ORD03588,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0148,ORD02201,5.0,Makanan datang cepat dan masih panas
+FB0149,ORD01802,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0150,ORD02783,4.0,Rendangnya empuk dan bumbunya meresap
+FB0151,ORD02512,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0152,ORD00773,4.0,Kopi talua enak dan hangat
+FB0153,ORD01546,5.0,Rendangnya empuk dan bumbunya meresap
+FB0154,ORD02739,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0155,ORD03564,5.0,"Teh talua favorit, wajib coba"
+FB0156,ORD02823,5.0,Suasana tradisional yang bersih dan nyaman
+FB0157,ORD00370,,Gulai tunjang kental dan lezat
+FB0158,ORD00129,5.0,Gulai tunjang kental dan lezat
+FB0159,ORD00421,4.0,Gulai tunjang kental dan lezat
+FB0160,ORD00506,5.0,Suasana tradisional yang bersih dan nyaman
+FB0161,ORD01149,5.0,Kopi talua enak dan hangat
+FB0162,ORD03554,3.0,Cukup enak tapi tempat agak ramai
+FB0163,ORD01216,5.0,Suasana tradisional yang bersih dan nyaman
+FB0164,ORD00816,4.0,Porsi pas dan harga terjangkau
+FB0165,ORD03487,5.0,Suasana tradisional yang bersih dan nyaman
+FB0166,ORD03807,4.0,Kopi talua enak dan hangat
+FB0167,ORD00020,5.0,Porsi pas dan harga terjangkau
+FB0168,ORD01148,4.0,Gulai tunjang kental dan lezat
+FB0169,ORD02709,5.0,"Teh talua favorit, wajib coba"
+FB0170,ORD02000,5.0,Suasana tradisional yang bersih dan nyaman
+FB0171,ORD03503,4.0,Porsi pas dan harga terjangkau
+FB0172,ORD01326,5.0,Rendangnya empuk dan bumbunya meresap
+FB0173,ORD02854,4.0,Makanan datang cepat dan masih panas
+FB0174,ORD00367,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0175,ORD03163,5.0,Kopi talua enak dan hangat
+FB0176,ORD02982,4.0,Rendangnya empuk dan bumbunya meresap
+FB0177,ORD02874,5.0,Gulai tunjang kental dan lezat
+FB0178,ORD00240,5.0,Porsi pas dan harga terjangkau
+FB0179,ORD01929,5.0,Rendangnya empuk dan bumbunya meresap
+FB0180,ORD03361,4.0,Porsi pas dan harga terjangkau
+FB0181,ORD03259,5.0,Kopi talua enak dan hangat
+FB0182,ORD02089,5.0,Suasana tradisional yang bersih dan nyaman
+FB0183,ORD02866,4.0,"Teh talua favorit, wajib coba"
+FB0184,ORD01097,4.0,Gulai tunjang kental dan lezat
+FB0185,ORD00587,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0186,ORD01812,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0187,ORD00305,5.0,"Teh talua favorit, wajib coba"
+FB0188,ORD01176,4.0,Suasana tradisional yang bersih dan nyaman
+FB0189,ORD00117,5.0,Gulai tunjang kental dan lezat
+FB0190,ORD02802,5.0,Kopi talua enak dan hangat
+FB0191,ORD02892,3.0,Cukup enak tapi tempat agak ramai
+FB0192,ORD01967,5.0,Suasana tradisional yang bersih dan nyaman
+FB0193,ORD00696,5.0,Gulai tunjang kental dan lezat
+FB0194,ORD01592,5.0,Rendangnya empuk dan bumbunya meresap
+FB0195,ORD01194,5.0,Rendangnya empuk dan bumbunya meresap
+FB0196,ORD00057,4.0,Kopi talua enak dan hangat
+FB0197,ORD01674,4.0,"Teh talua favorit, wajib coba"
+FB0198,ORD02345,4.0,"Teh talua favorit, wajib coba"
+FB0199,ORD00080,5.0,Porsi pas dan harga terjangkau
+FB0200,ORD00896,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0201,ORD00952,5.0,Porsi pas dan harga terjangkau
+FB0202,ORD03803,4.0,Makanan datang cepat dan masih panas
+FB0203,ORD02465,3.0,"Rasa oke, pelayanan biasa saja"
+FB0204,ORD00949,5.0,Makanan datang cepat dan masih panas
+FB0205,ORD02767,5.0,Suasana tradisional yang bersih dan nyaman
+FB0206,ORD02635,4.0,"Teh talua favorit, wajib coba"
+FB0207,ORD00905,5.0,Gulai tunjang kental dan lezat
+FB0208,ORD00903,5.0,Porsi pas dan harga terjangkau
+FB0209,ORD00252,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0210,ORD02564,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0211,ORD03095,5.0,"Teh talua favorit, wajib coba"
+FB0212,ORD01799,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0213,ORD03549,5.0,Porsi pas dan harga terjangkau
+FB0214,ORD00166,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0215,ORD02249,5.0,Kopi talua enak dan hangat
+FB0216,ORD01160,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0217,ORD01748,4.0,"Teh talua favorit, wajib coba"
+FB0218,ORD00058,4.0,Makanan datang cepat dan masih panas
+FB0219,ORD02038,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0220,ORD00032,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0221,ORD03099,4.0,Rendangnya empuk dan bumbunya meresap
+FB0222,ORD02011,4.0,Porsi pas dan harga terjangkau
+FB0223,ORD01084,5.0,"Teh talua favorit, wajib coba"
+FB0224,ORD00215,5.0,"Teh talua favorit, wajib coba"
+FB0225,ORD00224,5.0,Gulai tunjang kental dan lezat
+FB0226,ORD00284,5.0,Suasana tradisional yang bersih dan nyaman
+FB0227,ORD00521,5.0,Rendangnya empuk dan bumbunya meresap
+FB0228,ORD01316,4.0,Kopi talua enak dan hangat
+FB0229,ORD01469,5.0,Rendangnya empuk dan bumbunya meresap
+FB0230,ORD03720,4.0,Rendangnya empuk dan bumbunya meresap
+FB0231,ORD01221,5.0,Porsi pas dan harga terjangkau
+FB0232,ORD02241,5.0,"Teh talua favorit, wajib coba"
+FB0233,ORD00622,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0234,ORD02419,4.0,Makanan datang cepat dan masih panas
+FB0235,ORD01406,5.0,Makanan datang cepat dan masih panas
+FB0236,ORD03149,4.0,"Teh talua favorit, wajib coba"
+FB0237,ORD03641,5.0,"Teh talua favorit, wajib coba"
+FB0238,ORD00784,4.0,Porsi pas dan harga terjangkau
+FB0239,ORD03544,4.0,Gulai tunjang kental dan lezat
+FB0240,ORD02632,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0241,ORD02885,5.0,Kopi talua enak dan hangat
+FB0242,ORD01576,5.0,Makanan datang cepat dan masih panas
+FB0243,ORD01639,5.0,Makanan datang cepat dan masih panas
+FB0244,ORD02563,3.0,"Rasa oke, pelayanan biasa saja"
+FB0245,ORD03279,5.0,Gulai tunjang kental dan lezat
+FB0246,ORD01462,5.0,Gulai tunjang kental dan lezat
+FB0247,ORD02995,5.0,Suasana tradisional yang bersih dan nyaman
+FB0248,ORD01147,4.0,Rendangnya empuk dan bumbunya meresap
+FB0249,ORD03704,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0250,ORD03335,5.0,Kopi talua enak dan hangat
+FB0251,ORD03942,,Makanan datang cepat dan masih panas
+FB0252,ORD03508,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0253,ORD00039,5.0,Rendangnya empuk dan bumbunya meresap
+FB0254,ORD01535,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0255,ORD00557,5.0,"Teh talua favorit, wajib coba"
+FB0256,ORD03600,4.0,"Teh talua favorit, wajib coba"
+FB0257,ORD01002,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0258,ORD01934,5.0,Makanan datang cepat dan masih panas
+FB0259,ORD00340,4.0,Makanan datang cepat dan masih panas
+FB0260,ORD00515,3.0,Cukup enak tapi tempat agak ramai
+FB0261,ORD01269,5.0,Gulai tunjang kental dan lezat
+FB0262,ORD02868,5.0,Suasana tradisional yang bersih dan nyaman
+FB0263,ORD03130,4.0,"Teh talua favorit, wajib coba"
+FB0264,ORD03884,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0265,ORD01686,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0266,ORD00269,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0267,ORD03201,5.0,Porsi pas dan harga terjangkau
+FB0268,ORD03998,5.0,Rendangnya empuk dan bumbunya meresap
+FB0269,ORD01785,5.0,Rendangnya empuk dan bumbunya meresap
+FB0270,ORD02787,4.0,Suasana tradisional yang bersih dan nyaman
+FB0271,ORD02604,4.0,Suasana tradisional yang bersih dan nyaman
+FB0272,ORD01882,4.0,Suasana tradisional yang bersih dan nyaman
+FB0273,ORD02944,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0274,ORD01064,5.0,Rendangnya empuk dan bumbunya meresap
+FB0275,ORD00596,4.0,Gulai tunjang kental dan lezat
+FB0276,ORD02744,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0277,ORD02476,5.0,"Teh talua favorit, wajib coba"
+FB0278,ORD03802,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0279,ORD00940,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0280,ORD00143,5.0,Kopi talua enak dan hangat
+FB0281,ORD02108,5.0,Makanan datang cepat dan masih panas
+FB0282,ORD00629,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0283,ORD01900,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0284,ORD00276,4.0,Gulai tunjang kental dan lezat
+FB0285,ORD02370,5.0,Rendangnya empuk dan bumbunya meresap
+FB0286,ORD00510,4.0,Makanan datang cepat dan masih panas
+FB0287,ORD00702,5.0,Rendangnya empuk dan bumbunya meresap
+FB0288,ORD03261,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0289,ORD03818,5.0,Suasana tradisional yang bersih dan nyaman
+FB0290,ORD00412,4.0,Gulai tunjang kental dan lezat
+FB0291,ORD01410,5.0,Rendangnya empuk dan bumbunya meresap
+FB0292,ORD00383,4.0,Kopi talua enak dan hangat
+FB0293,ORD01275,4.0,Rendangnya empuk dan bumbunya meresap
+FB0294,ORD03055,4.0,Porsi pas dan harga terjangkau
+FB0295,ORD03849,5.0,Gulai tunjang kental dan lezat
+FB0296,ORD03092,4.0,Gulai tunjang kental dan lezat
+FB0297,ORD00427,5.0,Kopi talua enak dan hangat
+FB0298,ORD02351,4.0,Kopi talua enak dan hangat
+FB0299,ORD00180,3.0,"Lumayan, rasanya standar"
+FB0300,ORD01206,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0301,ORD00974,5.0,Rendangnya empuk dan bumbunya meresap
+FB0302,ORD01512,5.0,Rendangnya empuk dan bumbunya meresap
+FB0303,ORD02988,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0304,ORD01685,5.0,Gulai tunjang kental dan lezat
+FB0305,ORD00198,,Ayam pop-nya gurih dan sambalnya mantap
+FB0306,ORD00015,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0307,ORD03589,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0308,ORD01869,,Pelayanan ramah dan tempatnya nyaman
+FB0309,ORD03637,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0310,ORD03953,5.0,Gulai tunjang kental dan lezat
+FB0311,ORD01533,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0312,ORD02506,5.0,Rendangnya empuk dan bumbunya meresap
+FB0313,ORD03935,5.0,Rendangnya empuk dan bumbunya meresap
+FB0314,ORD00457,5.0,"Teh talua favorit, wajib coba"
+FB0315,ORD00250,4.0,"Teh talua favorit, wajib coba"
+FB0316,ORD00184,4.0,Porsi pas dan harga terjangkau
+FB0317,ORD01872,5.0,Porsi pas dan harga terjangkau
+FB0318,ORD03655,5.0,Porsi pas dan harga terjangkau
+FB0319,ORD02070,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0320,ORD01515,5.0,Suasana tradisional yang bersih dan nyaman
+FB0321,ORD01329,4.0,"Teh talua favorit, wajib coba"
+FB0322,ORD01284,5.0,Porsi pas dan harga terjangkau
+FB0323,ORD01340,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0324,ORD00917,3.0,Cukup enak tapi tempat agak ramai
+FB0325,ORD02605,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0326,ORD02118,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0327,ORD00848,5.0,Makanan datang cepat dan masih panas
+FB0328,ORD01116,4.0,Porsi pas dan harga terjangkau
+FB0329,ORD03486,5.0,Kopi talua enak dan hangat
+FB0330,ORD01151,4.0,"Teh talua favorit, wajib coba"
+FB0331,ORD02849,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0332,ORD03908,3.0,"Lumayan, rasanya standar"
+FB0333,ORD01230,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0334,ORD01204,4.0,"Teh talua favorit, wajib coba"
+FB0335,ORD00681,5.0,Makanan datang cepat dan masih panas
+FB0336,ORD02298,4.0,Kopi talua enak dan hangat
+FB0337,ORD01087,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0338,ORD01997,4.0,Suasana tradisional yang bersih dan nyaman
+FB0339,ORD01591,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0340,ORD02848,4.0,Makanan datang cepat dan masih panas
+FB0341,ORD00051,5.0,Porsi pas dan harga terjangkau
+FB0342,ORD03496,4.0,Rendangnya empuk dan bumbunya meresap
+FB0343,ORD00193,5.0,Gulai tunjang kental dan lezat
+FB0344,ORD03107,4.0,"Teh talua favorit, wajib coba"
+FB0345,ORD01309,5.0,Makanan datang cepat dan masih panas
+FB0346,ORD01237,4.0,Makanan datang cepat dan masih panas
+FB0347,ORD03649,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0348,ORD00148,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0349,ORD02911,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0350,ORD03289,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0351,ORD00323,5.0,"Teh talua favorit, wajib coba"
+FB0352,ORD00279,3.0,"Rasa oke, pelayanan biasa saja"
+FB0353,ORD02167,4.0,Suasana tradisional yang bersih dan nyaman
+FB0354,ORD03214,5.0,Kopi talua enak dan hangat
+FB0355,ORD03305,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0356,ORD02576,5.0,Rendangnya empuk dan bumbunya meresap
+FB0357,ORD00898,5.0,Rendangnya empuk dan bumbunya meresap
+FB0358,ORD01490,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0359,ORD00153,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0360,ORD03459,5.0,Makanan datang cepat dan masih panas
+FB0361,ORD03530,5.0,Suasana tradisional yang bersih dan nyaman
+FB0362,ORD01232,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0363,ORD02025,,Porsi pas dan harga terjangkau
+FB0364,ORD03482,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0365,ORD03945,5.0,Suasana tradisional yang bersih dan nyaman
+FB0366,ORD00567,4.0,Gulai tunjang kental dan lezat
+FB0367,ORD02296,5.0,Kopi talua enak dan hangat
+FB0368,ORD03029,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0369,ORD02147,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0370,ORD00891,4.0,"Teh talua favorit, wajib coba"
+FB0371,ORD01647,4.0,Makanan datang cepat dan masih panas
+FB0372,ORD00264,5.0,Makanan datang cepat dan masih panas
+FB0373,ORD03618,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0374,ORD03017,5.0,Gulai tunjang kental dan lezat
+FB0375,ORD03793,4.0,Makanan datang cepat dan masih panas
+FB0376,ORD03952,4.0,Kopi talua enak dan hangat
+FB0377,ORD02490,4.0,"Teh talua favorit, wajib coba"
+FB0378,ORD03246,5.0,Kopi talua enak dan hangat
+FB0379,ORD00293,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0380,ORD01386,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0381,ORD01061,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0382,ORD00375,5.0,"Teh talua favorit, wajib coba"
+FB0383,ORD03593,4.0,Kopi talua enak dan hangat
+FB0384,ORD00313,5.0,Porsi pas dan harga terjangkau
+FB0385,ORD03461,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0386,ORD02631,5.0,Kopi talua enak dan hangat
+FB0387,ORD02818,4.0,"Teh talua favorit, wajib coba"
+FB0388,ORD01096,5.0,Rendangnya empuk dan bumbunya meresap
+FB0389,ORD00451,5.0,Makanan datang cepat dan masih panas
+FB0390,ORD00863,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0391,ORD03696,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0392,ORD01502,4.0,Gulai tunjang kental dan lezat
+FB0393,ORD02305,4.0,Makanan datang cepat dan masih panas
+FB0394,ORD03678,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0395,ORD01983,4.0,Gulai tunjang kental dan lezat
+FB0396,ORD02059,4.0,Porsi pas dan harga terjangkau
+FB0397,ORD03659,4.0,Porsi pas dan harga terjangkau
+FB0398,ORD02257,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0399,ORD03713,4.0,Gulai tunjang kental dan lezat
+FB0400,ORD02332,,"Tidak buruk, mungkin kembali lagi"
+FB0401,ORD01219,5.0,Porsi pas dan harga terjangkau
+FB0402,ORD01023,5.0,Suasana tradisional yang bersih dan nyaman
+FB0403,ORD03014,5.0,Suasana tradisional yang bersih dan nyaman
+FB0404,ORD03114,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0405,ORD01835,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0406,ORD03110,4.0,"Teh talua favorit, wajib coba"
+FB0407,ORD00591,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0408,ORD00762,5.0,Kopi talua enak dan hangat
+FB0409,ORD01631,5.0,Kopi talua enak dan hangat
+FB0410,ORD00065,5.0,"Teh talua favorit, wajib coba"
+FB0411,ORD00083,,Pelayanan ramah dan tempatnya nyaman
+FB0412,ORD02231,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0413,ORD00480,5.0,Makanan datang cepat dan masih panas
+FB0414,ORD02401,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0415,ORD02161,5.0,Rendangnya empuk dan bumbunya meresap
+FB0416,ORD00498,5.0,Kopi talua enak dan hangat
+FB0417,ORD01483,5.0,"Teh talua favorit, wajib coba"
+FB0418,ORD02429,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0419,ORD00790,4.0,"Teh talua favorit, wajib coba"
+FB0420,ORD00709,5.0,Suasana tradisional yang bersih dan nyaman
+FB0421,ORD03955,5.0,"Teh talua favorit, wajib coba"
+FB0422,ORD02321,5.0,Makanan datang cepat dan masih panas
+FB0423,ORD02306,4.0,"Teh talua favorit, wajib coba"
+FB0424,ORD00841,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0425,ORD01514,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0426,ORD03627,4.0,Porsi pas dan harga terjangkau
+FB0427,ORD02398,4.0,Suasana tradisional yang bersih dan nyaman
+FB0428,ORD01041,5.0,"Teh talua favorit, wajib coba"
+FB0429,ORD00133,5.0,Suasana tradisional yang bersih dan nyaman
+FB0430,ORD00329,5.0,Kopi talua enak dan hangat
+FB0431,ORD01282,5.0,Makanan datang cepat dan masih panas
+FB0432,ORD00319,4.0,Suasana tradisional yang bersih dan nyaman
+FB0433,ORD02891,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0434,ORD02301,5.0,Makanan datang cepat dan masih panas
+FB0435,ORD02187,5.0,Kopi talua enak dan hangat
+FB0436,ORD00448,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0437,ORD03031,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0438,ORD02566,5.0,Makanan datang cepat dan masih panas
+FB0439,ORD00849,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0440,ORD00050,5.0,Gulai tunjang kental dan lezat
+FB0441,ORD01039,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0442,ORD01571,5.0,"Teh talua favorit, wajib coba"
+FB0443,ORD02397,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0444,ORD01652,5.0,Rendangnya empuk dan bumbunya meresap
+FB0445,ORD01539,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0446,ORD01987,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0447,ORD00930,4.0,Rendangnya empuk dan bumbunya meresap
+FB0448,ORD02491,5.0,Rendangnya empuk dan bumbunya meresap
+FB0449,ORD02974,5.0,Rendangnya empuk dan bumbunya meresap
+FB0450,ORD00405,5.0,Porsi pas dan harga terjangkau
+FB0451,ORD00036,4.0,Rendangnya empuk dan bumbunya meresap
+FB0452,ORD00934,5.0,Porsi pas dan harga terjangkau
+FB0453,ORD00213,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0454,ORD01095,5.0,Kopi talua enak dan hangat
+FB0455,ORD01557,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0456,ORD01613,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0457,ORD02668,4.0,Makanan datang cepat dan masih panas
+FB0458,ORD03862,4.0,Makanan datang cepat dan masih panas
+FB0459,ORD02608,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0460,ORD00070,4.0,"Teh talua favorit, wajib coba"
+FB0461,ORD01045,5.0,Kopi talua enak dan hangat
+FB0462,ORD00385,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0463,ORD01014,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0464,ORD01153,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0465,ORD02195,5.0,Porsi pas dan harga terjangkau
+FB0466,ORD01071,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0467,ORD03805,5.0,Makanan datang cepat dan masih panas
+FB0468,ORD02431,4.0,"Teh talua favorit, wajib coba"
+FB0469,ORD00462,5.0,Kopi talua enak dan hangat
+FB0470,ORD01289,4.0,Kopi talua enak dan hangat
+FB0471,ORD00165,4.0,Gulai tunjang kental dan lezat
+FB0472,ORD01782,5.0,Porsi pas dan harga terjangkau
+FB0473,ORD02554,4.0,Kopi talua enak dan hangat
+FB0474,ORD03207,4.0,Porsi pas dan harga terjangkau
+FB0475,ORD00202,,"Teh talua favorit, wajib coba"
+FB0476,ORD03073,4.0,Gulai tunjang kental dan lezat
+FB0477,ORD02962,5.0,Suasana tradisional yang bersih dan nyaman
+FB0478,ORD03205,5.0,Makanan datang cepat dan masih panas
+FB0479,ORD00838,5.0,Gulai tunjang kental dan lezat
+FB0480,ORD02097,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0481,ORD03991,4.0,Kopi talua enak dan hangat
+FB0482,ORD03074,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0483,ORD00458,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0484,ORD00303,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0485,ORD00176,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0486,ORD03786,5.0,Gulai tunjang kental dan lezat
+FB0487,ORD03889,4.0,Kopi talua enak dan hangat
+FB0488,ORD02016,4.0,Rendangnya empuk dan bumbunya meresap
+FB0489,ORD01986,4.0,Makanan datang cepat dan masih panas
+FB0490,ORD00740,5.0,Kopi talua enak dan hangat
+FB0491,ORD03960,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0492,ORD01843,5.0,Rendangnya empuk dan bumbunya meresap
+FB0493,ORD02965,4.0,Makanan datang cepat dan masih panas
+FB0494,ORD01390,4.0,Kopi talua enak dan hangat
+FB0495,ORD02777,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0496,ORD03865,4.0,"Teh talua favorit, wajib coba"
+FB0497,ORD03463,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0498,ORD01461,,Rendangnya empuk dan bumbunya meresap
+FB0499,ORD02007,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0500,ORD02471,4.0,Porsi pas dan harga terjangkau
+FB0501,ORD03798,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0502,ORD00204,4.0,Kopi talua enak dan hangat
+FB0503,ORD00469,5.0,Makanan datang cepat dan masih panas
+FB0504,ORD02569,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0505,ORD00750,4.0,Porsi pas dan harga terjangkau
+FB0506,ORD02559,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0507,ORD02800,5.0,Rendangnya empuk dan bumbunya meresap
+FB0508,ORD00035,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0509,ORD03243,4.0,Suasana tradisional yang bersih dan nyaman
+FB0510,ORD01899,5.0,Porsi pas dan harga terjangkau
+FB0511,ORD02643,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0512,ORD01057,4.0,Porsi pas dan harga terjangkau
+FB0513,ORD00721,5.0,"Teh talua favorit, wajib coba"
+FB0514,ORD02626,4.0,"Teh talua favorit, wajib coba"
+FB0515,ORD00617,3.0,"Rasa oke, pelayanan biasa saja"
+FB0516,ORD02966,5.0,"Teh talua favorit, wajib coba"
+FB0517,ORD01082,5.0,"Teh talua favorit, wajib coba"
+FB0518,ORD03235,4.0,Suasana tradisional yang bersih dan nyaman
+FB0519,ORD02044,,Makanan datang cepat dan masih panas
+FB0520,ORD03594,5.0,Rendangnya empuk dan bumbunya meresap
+FB0521,ORD02252,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0522,ORD02176,5.0,Rendangnya empuk dan bumbunya meresap
+FB0523,ORD02811,5.0,Makanan datang cepat dan masih panas
+FB0524,ORD03331,4.0,Suasana tradisional yang bersih dan nyaman
+FB0525,ORD03757,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0526,ORD01068,4.0,Suasana tradisional yang bersih dan nyaman
+FB0527,ORD03382,5.0,Gulai tunjang kental dan lezat
+FB0528,ORD01500,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0529,ORD03875,4.0,Makanan datang cepat dan masih panas
+FB0530,ORD01701,4.0,Gulai tunjang kental dan lezat
+FB0531,ORD00590,5.0,Makanan datang cepat dan masih panas
+FB0532,ORD00087,5.0,Makanan datang cepat dan masih panas
+FB0533,ORD00270,5.0,Makanan datang cepat dan masih panas
+FB0534,ORD00309,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0535,ORD01597,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0536,ORD02645,4.0,"Teh talua favorit, wajib coba"
+FB0537,ORD03391,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0538,ORD00781,5.0,Makanan datang cepat dan masih panas
+FB0539,ORD00574,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0540,ORD02496,5.0,"Teh talua favorit, wajib coba"
+FB0541,ORD01081,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0542,ORD02862,5.0,Gulai tunjang kental dan lezat
+FB0543,ORD01016,4.0,Gulai tunjang kental dan lezat
+FB0544,ORD01471,5.0,Rendangnya empuk dan bumbunya meresap
+FB0545,ORD03462,4.0,Suasana tradisional yang bersih dan nyaman
+FB0546,ORD01159,4.0,Kopi talua enak dan hangat
+FB0547,ORD01341,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0548,ORD01062,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0549,ORD01273,5.0,Suasana tradisional yang bersih dan nyaman
+FB0550,ORD02990,4.0,Porsi pas dan harga terjangkau
+FB0551,ORD01891,5.0,Kopi talua enak dan hangat
+FB0552,ORD03023,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0553,ORD00430,5.0,Gulai tunjang kental dan lezat
+FB0554,ORD03812,5.0,Kopi talua enak dan hangat
+FB0555,ORD01395,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0556,ORD01267,5.0,Gulai tunjang kental dan lezat
+FB0557,ORD01691,4.0,Rendangnya empuk dan bumbunya meresap
+FB0558,ORD00834,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0559,ORD03057,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0560,ORD00161,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0561,ORD00873,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0562,ORD01558,4.0,Gulai tunjang kental dan lezat
+FB0563,ORD01172,5.0,Suasana tradisional yang bersih dan nyaman
+FB0564,ORD00110,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0565,ORD00814,4.0,Porsi pas dan harga terjangkau
+FB0566,ORD00251,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0567,ORD03208,5.0,"Teh talua favorit, wajib coba"
+FB0568,ORD03616,4.0,Kopi talua enak dan hangat
+FB0569,ORD03189,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0570,ORD02369,5.0,Rendangnya empuk dan bumbunya meresap
+FB0571,ORD01420,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0572,ORD03869,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0573,ORD02523,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0574,ORD03003,5.0,Kopi talua enak dan hangat
+FB0575,ORD03371,3.0,"Lumayan, rasanya standar"
+FB0576,ORD00749,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0577,ORD01850,5.0,Porsi pas dan harga terjangkau
+FB0578,ORD00347,,Pelayanan ramah dan tempatnya nyaman
+FB0579,ORD01700,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0580,ORD01343,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0581,ORD03255,5.0,Gulai tunjang kental dan lezat
+FB0582,ORD02717,5.0,Gulai tunjang kental dan lezat
+FB0583,ORD01428,5.0,Gulai tunjang kental dan lezat
+FB0584,ORD02713,4.0,Rendangnya empuk dan bumbunya meresap
+FB0585,ORD01479,5.0,Makanan datang cepat dan masih panas
+FB0586,ORD01973,5.0,Gulai tunjang kental dan lezat
+FB0587,ORD02050,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0588,ORD03131,5.0,"Teh talua favorit, wajib coba"
+FB0589,ORD02912,4.0,Makanan datang cepat dan masih panas
+FB0590,ORD01622,4.0,Kopi talua enak dan hangat
+FB0591,ORD02286,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0592,ORD03658,5.0,Gulai tunjang kental dan lezat
+FB0593,ORD01867,5.0,"Teh talua favorit, wajib coba"
+FB0594,ORD02028,5.0,Kopi talua enak dan hangat
+FB0595,ORD00577,5.0,Kopi talua enak dan hangat
+FB0596,ORD03405,3.0,"Lumayan, rasanya standar"
+FB0597,ORD00805,2.0,Pesanan datang terlalu lama
+FB0598,ORD00765,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0599,ORD03782,5.0,Rendangnya empuk dan bumbunya meresap
+FB0600,ORD02793,5.0,"Teh talua favorit, wajib coba"
+FB0601,ORD03975,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0602,ORD00747,4.0,Gulai tunjang kental dan lezat
+FB0603,ORD00667,5.0,Porsi pas dan harga terjangkau
+FB0604,ORD02978,5.0,"Teh talua favorit, wajib coba"
+FB0605,ORD02889,4.0,Kopi talua enak dan hangat
+FB0606,ORD03870,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0607,ORD03221,5.0,Rendangnya empuk dan bumbunya meresap
+FB0608,ORD03878,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0609,ORD03943,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0610,ORD03030,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0611,ORD00733,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0612,ORD01318,4.0,Gulai tunjang kental dan lezat
+FB0613,ORD03556,,Makanan datang cepat dan masih panas
+FB0614,ORD03648,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0615,ORD01306,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0616,ORD01651,4.0,Suasana tradisional yang bersih dan nyaman
+FB0617,ORD01510,5.0,Gulai tunjang kental dan lezat
+FB0618,ORD00361,5.0,Gulai tunjang kental dan lezat
+FB0619,ORD03240,4.0,Porsi pas dan harga terjangkau
+FB0620,ORD02620,4.0,Gulai tunjang kental dan lezat
+FB0621,ORD01028,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0622,ORD01859,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0623,ORD03283,5.0,Porsi pas dan harga terjangkau
+FB0624,ORD03258,5.0,Porsi pas dan harga terjangkau
+FB0625,ORD03990,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0626,ORD01670,4.0,Kopi talua enak dan hangat
+FB0627,ORD01384,4.0,Gulai tunjang kental dan lezat
+FB0628,ORD03458,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0629,ORD00188,5.0,Porsi pas dan harga terjangkau
+FB0630,ORD03192,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0631,ORD02066,4.0,Kopi talua enak dan hangat
+FB0632,ORD03434,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0633,ORD01298,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0634,ORD01819,3.0,Cukup enak tapi tempat agak ramai
+FB0635,ORD02598,5.0,Kopi talua enak dan hangat
+FB0636,ORD03913,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0637,ORD03674,5.0,"Teh talua favorit, wajib coba"
+FB0638,ORD01223,5.0,Rendangnya empuk dan bumbunya meresap
+FB0639,ORD00183,5.0,Makanan datang cepat dan masih panas
+FB0640,ORD01258,,Gulai tunjang kental dan lezat
+FB0641,ORD03062,5.0,"Teh talua favorit, wajib coba"
+FB0642,ORD00346,3.0,"Rasa oke, pelayanan biasa saja"
+FB0643,ORD02425,4.0,Gulai tunjang kental dan lezat
+FB0644,ORD00449,4.0,"Teh talua favorit, wajib coba"
+FB0645,ORD02152,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0646,ORD01947,5.0,Makanan datang cepat dan masih panas
+FB0647,ORD03947,4.0,Rendangnya empuk dan bumbunya meresap
+FB0648,ORD01735,5.0,Makanan datang cepat dan masih panas
+FB0649,ORD00499,5.0,Makanan datang cepat dan masih panas
+FB0650,ORD03164,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0651,ORD02380,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0652,ORD01713,5.0,Suasana tradisional yang bersih dan nyaman
+FB0653,ORD01007,4.0,Rendangnya empuk dan bumbunya meresap
+FB0654,ORD02343,5.0,Rendangnya empuk dan bumbunya meresap
+FB0655,ORD01883,4.0,Kopi talua enak dan hangat
+FB0656,ORD02105,5.0,Suasana tradisional yang bersih dan nyaman
+FB0657,ORD00339,4.0,Porsi pas dan harga terjangkau
+FB0658,ORD00487,5.0,Suasana tradisional yang bersih dan nyaman
+FB0659,ORD00584,4.0,Suasana tradisional yang bersih dan nyaman
+FB0660,ORD01278,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0661,ORD02873,5.0,Kopi talua enak dan hangat
+FB0662,ORD02763,4.0,Suasana tradisional yang bersih dan nyaman
+FB0663,ORD03357,4.0,Suasana tradisional yang bersih dan nyaman
+FB0664,ORD02366,5.0,Gulai tunjang kental dan lezat
+FB0665,ORD00068,5.0,Suasana tradisional yang bersih dan nyaman
+FB0666,ORD01993,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0667,ORD02436,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0668,ORD00267,5.0,Porsi pas dan harga terjangkau
+FB0669,ORD02699,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0670,ORD02263,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0671,ORD00986,5.0,Rendangnya empuk dan bumbunya meresap
+FB0672,ORD01209,5.0,Gulai tunjang kental dan lezat
+FB0673,ORD03280,5.0,Makanan datang cepat dan masih panas
+FB0674,ORD02372,5.0,"Teh talua favorit, wajib coba"
+FB0675,ORD02584,4.0,Gulai tunjang kental dan lezat
+FB0676,ORD03801,5.0,Gulai tunjang kental dan lezat
+FB0677,ORD00232,4.0,"Teh talua favorit, wajib coba"
+FB0678,ORD03102,4.0,Suasana tradisional yang bersih dan nyaman
+FB0679,ORD01037,5.0,"Teh talua favorit, wajib coba"
+FB0680,ORD01762,4.0,Gulai tunjang kental dan lezat
+FB0681,ORD00096,3.0,"Rasa oke, pelayanan biasa saja"
+FB0682,ORD03764,5.0,Makanan datang cepat dan masih panas
+FB0683,ORD03352,5.0,Kopi talua enak dan hangat
+FB0684,ORD03132,4.0,Porsi pas dan harga terjangkau
+FB0685,ORD00828,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0686,ORD01526,3.0,Cukup enak tapi tempat agak ramai
+FB0687,ORD01362,4.0,Makanan datang cepat dan masih panas
+FB0688,ORD03316,5.0,Gulai tunjang kental dan lezat
+FB0689,ORD00455,5.0,"Teh talua favorit, wajib coba"
+FB0690,ORD03440,5.0,Gulai tunjang kental dan lezat
+FB0691,ORD03604,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0692,ORD03852,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0693,ORD03829,5.0,Suasana tradisional yang bersih dan nyaman
+FB0694,ORD01856,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0695,ORD03536,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0696,ORD01478,4.0,"Teh talua favorit, wajib coba"
+FB0697,ORD02651,5.0,Gulai tunjang kental dan lezat
+FB0698,ORD01280,4.0,Kopi talua enak dan hangat
+FB0699,ORD01645,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0700,ORD00297,5.0,Makanan datang cepat dan masih panas
+FB0701,ORD00288,5.0,Kopi talua enak dan hangat
+FB0702,ORD02143,5.0,Rendangnya empuk dan bumbunya meresap
+FB0703,ORD00645,5.0,Makanan datang cepat dan masih panas
+FB0704,ORD03779,4.0,Kopi talua enak dan hangat
+FB0705,ORD00793,5.0,Suasana tradisional yang bersih dan nyaman
+FB0706,ORD01561,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0707,ORD01542,4.0,Kopi talua enak dan hangat
+FB0708,ORD01066,2.0,Dendeng balado agak keras dan lambat disajikan
+FB0709,ORD00442,5.0,Porsi pas dan harga terjangkau
+FB0710,ORD03334,4.0,Porsi pas dan harga terjangkau
+FB0711,ORD01550,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0712,ORD00526,4.0,Gulai tunjang kental dan lezat
+FB0713,ORD01482,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0714,ORD03983,4.0,Rendangnya empuk dan bumbunya meresap
+FB0715,ORD02275,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0716,ORD02516,4.0,Suasana tradisional yang bersih dan nyaman
+FB0717,ORD00520,5.0,Makanan datang cepat dan masih panas
+FB0718,ORD02816,5.0,Kopi talua enak dan hangat
+FB0719,ORD01834,5.0,Rendangnya empuk dan bumbunya meresap
+FB0720,ORD00572,4.0,Porsi pas dan harga terjangkau
+FB0721,ORD00580,5.0,Suasana tradisional yang bersih dan nyaman
+FB0722,ORD02426,4.0,Gulai tunjang kental dan lezat
+FB0723,ORD00625,5.0,Suasana tradisional yang bersih dan nyaman
+FB0724,ORD00461,5.0,Makanan datang cepat dan masih panas
+FB0725,ORD03668,5.0,Gulai tunjang kental dan lezat
+FB0726,ORD00228,4.0,Suasana tradisional yang bersih dan nyaman
+FB0727,ORD02099,5.0,Kopi talua enak dan hangat
+FB0728,ORD00842,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0729,ORD03326,5.0,Porsi pas dan harga terjangkau
+FB0730,ORD01754,5.0,"Teh talua favorit, wajib coba"
+FB0731,ORD03819,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0732,ORD01337,4.0,"Teh talua favorit, wajib coba"
+FB0733,ORD03386,3.0,"Rasa oke, pelayanan biasa saja"
+FB0734,ORD01114,5.0,Makanan datang cepat dan masih panas
+FB0735,ORD02470,4.0,Suasana tradisional yang bersih dan nyaman
+FB0736,ORD02836,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0737,ORD02902,4.0,Makanan datang cepat dan masih panas
+FB0738,ORD01003,5.0,"Teh talua favorit, wajib coba"
+FB0739,ORD01968,5.0,Porsi pas dan harga terjangkau
+FB0740,ORD00833,4.0,Rendangnya empuk dan bumbunya meresap
+FB0741,ORD02583,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0742,ORD00775,5.0,Gulai tunjang kental dan lezat
+FB0743,ORD02111,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0744,ORD02515,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0745,ORD02430,5.0,Gulai tunjang kental dan lezat
+FB0746,ORD00601,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0747,ORD02282,4.0,Kopi talua enak dan hangat
+FB0748,ORD03808,5.0,Rendangnya empuk dan bumbunya meresap
+FB0749,ORD00001,5.0,Gulai tunjang kental dan lezat
+FB0750,ORD03551,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0751,ORD01111,,Kopi talua enak dan hangat
+FB0752,ORD03848,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0753,ORD02715,4.0,Rendangnya empuk dan bumbunya meresap
+FB0754,ORD03930,5.0,Porsi pas dan harga terjangkau
+FB0755,ORD02423,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0756,ORD00260,4.0,Kopi talua enak dan hangat
+FB0757,ORD02292,5.0,Porsi pas dan harga terjangkau
+FB0758,ORD00926,5.0,"Teh talua favorit, wajib coba"
+FB0759,ORD02395,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0760,ORD02845,,Pelayanan ramah dan tempatnya nyaman
+FB0761,ORD03184,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0762,ORD00676,5.0,Porsi pas dan harga terjangkau
+FB0763,ORD01909,5.0,Makanan datang cepat dan masih panas
+FB0764,ORD02623,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0765,ORD01485,4.0,Makanan datang cepat dan masih panas
+FB0766,ORD00185,5.0,Kopi talua enak dan hangat
+FB0767,ORD00292,5.0,Gulai tunjang kental dan lezat
+FB0768,ORD03344,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0769,ORD01661,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0770,ORD02331,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0771,ORD03654,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0772,ORD02533,5.0,Suasana tradisional yang bersih dan nyaman
+FB0773,ORD02898,5.0,Kopi talua enak dan hangat
+FB0774,ORD00718,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0775,ORD02256,5.0,Suasana tradisional yang bersih dan nyaman
+FB0776,ORD00435,5.0,Kopi talua enak dan hangat
+FB0777,ORD03137,4.0,Kopi talua enak dan hangat
+FB0778,ORD00227,4.0,Rendangnya empuk dan bumbunya meresap
+FB0779,ORD00924,4.0,Porsi pas dan harga terjangkau
+FB0780,ORD01912,4.0,Makanan datang cepat dan masih panas
+FB0781,ORD03483,3.0,Cukup enak tapi tempat agak ramai
+FB0782,ORD02934,4.0,Rendangnya empuk dan bumbunya meresap
+FB0783,ORD03476,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0784,ORD00840,5.0,Suasana tradisional yang bersih dan nyaman
+FB0785,ORD02357,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0786,ORD00756,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0787,ORD01073,5.0,Makanan datang cepat dan masih panas
+FB0788,ORD03843,5.0,Makanan datang cepat dan masih panas
+FB0789,ORD03413,5.0,Kopi talua enak dan hangat
+FB0790,ORD00468,4.0,Rendangnya empuk dan bumbunya meresap
+FB0791,ORD01358,5.0,Porsi pas dan harga terjangkau
+FB0792,ORD00394,5.0,Porsi pas dan harga terjangkau
+FB0793,ORD02290,4.0,Porsi pas dan harga terjangkau
+FB0794,ORD03598,5.0,Makanan datang cepat dan masih panas
+FB0795,ORD02759,4.0,"Teh talua favorit, wajib coba"
+FB0796,ORD00452,5.0,Suasana tradisional yang bersih dan nyaman
+FB0797,ORD00876,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0798,ORD00389,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0799,ORD03376,4.0,Rendangnya empuk dan bumbunya meresap
+FB0800,ORD03196,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0801,ORD01757,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0802,ORD00728,4.0,Porsi pas dan harga terjangkau
+FB0803,ORD03872,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0804,ORD00669,4.0,Rendangnya empuk dan bumbunya meresap
+FB0805,ORD03435,4.0,Kopi talua enak dan hangat
+FB0806,ORD03321,4.0,Kopi talua enak dan hangat
+FB0807,ORD02092,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0808,ORD01424,4.0,"Teh talua favorit, wajib coba"
+FB0809,ORD03977,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0810,ORD03540,5.0,Kopi talua enak dan hangat
+FB0811,ORD01444,5.0,Kopi talua enak dan hangat
+FB0812,ORD00824,5.0,Porsi pas dan harga terjangkau
+FB0813,ORD03595,5.0,"Teh talua favorit, wajib coba"
+FB0814,ORD00259,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0815,ORD03150,5.0,"Teh talua favorit, wajib coba"
+FB0816,ORD00763,4.0,Makanan datang cepat dan masih panas
+FB0817,ORD00525,2.0,Menu yang dipesan sempat habis
+FB0818,ORD01948,4.0,Rendangnya empuk dan bumbunya meresap
+FB0819,ORD01504,5.0,Suasana tradisional yang bersih dan nyaman
+FB0820,ORD02781,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0821,ORD03447,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0822,ORD03312,3.0,"Lumayan, rasanya standar"
+FB0823,ORD01050,5.0,Gulai tunjang kental dan lezat
+FB0824,ORD00116,5.0,Suasana tradisional yang bersih dan nyaman
+FB0825,ORD02032,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0826,ORD03148,5.0,"Teh talua favorit, wajib coba"
+FB0827,ORD03689,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0828,ORD02492,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0829,ORD02981,5.0,Kopi talua enak dan hangat
+FB0830,ORD03755,5.0,Porsi pas dan harga terjangkau
+FB0831,ORD00566,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0832,ORD03323,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0833,ORD02498,5.0,Kopi talua enak dan hangat
+FB0834,ORD01930,5.0,Porsi pas dan harga terjangkau
+FB0835,ORD00272,5.0,Gulai tunjang kental dan lezat
+FB0836,ORD00871,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0837,ORD01056,4.0,Rendangnya empuk dan bumbunya meresap
+FB0838,ORD01807,5.0,Makanan datang cepat dan masih panas
+FB0839,ORD00636,4.0,Kopi talua enak dan hangat
+FB0840,ORD02667,5.0,Kopi talua enak dan hangat
+FB0841,ORD03635,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0842,ORD00229,5.0,Kopi talua enak dan hangat
+FB0843,ORD00505,5.0,Makanan datang cepat dan masih panas
+FB0844,ORD02318,4.0,Rendangnya empuk dan bumbunya meresap
+FB0845,ORD03524,5.0,Kopi talua enak dan hangat
+FB0846,ORD03178,5.0,Rendangnya empuk dan bumbunya meresap
+FB0847,ORD00271,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0848,ORD00404,5.0,Gulai tunjang kental dan lezat
+FB0849,ORD00881,2.0,Gulai kurang panas karena lama disajikan
+FB0850,ORD02595,5.0,Gulai tunjang kental dan lezat
+FB0851,ORD01380,5.0,Porsi pas dan harga terjangkau
+FB0852,ORD02810,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0853,ORD03978,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0854,ORD02869,5.0,Gulai tunjang kental dan lezat
+FB0855,ORD02171,4.0,Gulai tunjang kental dan lezat
+FB0856,ORD02359,4.0,"Teh talua favorit, wajib coba"
+FB0857,ORD00219,4.0,Kopi talua enak dan hangat
+FB0858,ORD03624,4.0,Makanan datang cepat dan masih panas
+FB0859,ORD01233,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0860,ORD01679,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0861,ORD02686,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0862,ORD03215,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0863,ORD00619,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0864,ORD03113,4.0,Gulai tunjang kental dan lezat
+FB0865,ORD03868,5.0,Porsi pas dan harga terjangkau
+FB0866,ORD00310,5.0,Porsi pas dan harga terjangkau
+FB0867,ORD02035,4.0,Kopi talua enak dan hangat
+FB0868,ORD00527,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0869,ORD00010,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0870,ORD02780,5.0,Kopi talua enak dan hangat
+FB0871,ORD03059,5.0,Gulai tunjang kental dan lezat
+FB0872,ORD02839,5.0,"Teh talua favorit, wajib coba"
+FB0873,ORD03369,3.0,"Lumayan, rasanya standar"
+FB0874,ORD03529,4.0,Gulai tunjang kental dan lezat
+FB0875,ORD03676,5.0,Porsi pas dan harga terjangkau
+FB0876,ORD03083,4.0,Gulai tunjang kental dan lezat
+FB0877,ORD03916,5.0,Porsi pas dan harga terjangkau
+FB0878,ORD03858,5.0,Porsi pas dan harga terjangkau
+FB0879,ORD02785,,Ayam pop-nya gurih dan sambalnya mantap
+FB0880,ORD00819,5.0,Makanan datang cepat dan masih panas
+FB0881,ORD01218,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0882,ORD00964,5.0,Gulai tunjang kental dan lezat
+FB0883,ORD02375,5.0,Gulai tunjang kental dan lezat
+FB0884,ORD01401,4.0,Gulai tunjang kental dan lezat
+FB0885,ORD03892,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0886,ORD00104,5.0,Suasana tradisional yang bersih dan nyaman
+FB0887,ORD00049,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0888,ORD01896,5.0,Kopi talua enak dan hangat
+FB0889,ORD02638,5.0,Rendangnya empuk dan bumbunya meresap
+FB0890,ORD02432,4.0,Gulai tunjang kental dan lezat
+FB0891,ORD02637,3.0,Cukup enak tapi tempat agak ramai
+FB0892,ORD03940,4.0,Kopi talua enak dan hangat
+FB0893,ORD00030,4.0,Porsi pas dan harga terjangkau
+FB0894,ORD02882,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0895,ORD01568,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0896,ORD00706,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0897,ORD01456,4.0,Makanan datang cepat dan masih panas
+FB0898,ORD00810,4.0,Gulai tunjang kental dan lezat
+FB0899,ORD02698,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0900,ORD03629,5.0,Rendangnya empuk dan bumbunya meresap
+FB0901,ORD02846,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0902,ORD02756,3.0,Cukup enak tapi tempat agak ramai
+FB0903,ORD01220,5.0,Suasana tradisional yang bersih dan nyaman
+FB0904,ORD01660,5.0,Gulai tunjang kental dan lezat
+FB0905,ORD03646,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0906,ORD03826,5.0,Kopi talua enak dan hangat
+FB0907,ORD02145,3.0,Cukup enak tapi tempat agak ramai
+FB0908,ORD00919,4.0,Porsi pas dan harga terjangkau
+FB0909,ORD03613,5.0,Makanan datang cepat dan masih panas
+FB0910,ORD00074,,Makanan datang cepat dan masih panas
+FB0911,ORD02098,4.0,Makanan datang cepat dan masih panas
+FB0912,ORD02487,5.0,Suasana tradisional yang bersih dan nyaman
+FB0913,ORD02729,5.0,Gulai tunjang kental dan lezat
+FB0914,ORD02333,4.0,Kopi talua enak dan hangat
+FB0915,ORD02441,5.0,"Teh talua favorit, wajib coba"
+FB0916,ORD00037,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0917,ORD01489,5.0,Suasana tradisional yang bersih dan nyaman
+FB0918,ORD01808,4.0,"Teh talua favorit, wajib coba"
+FB0919,ORD03133,3.0,"Lumayan, rasanya standar"
+FB0920,ORD01657,5.0,Rendangnya empuk dan bumbunya meresap
+FB0921,ORD00634,4.0,Rendangnya empuk dan bumbunya meresap
+FB0922,ORD02368,4.0,Suasana tradisional yang bersih dan nyaman
+FB0923,ORD00593,4.0,Rendangnya empuk dan bumbunya meresap
+FB0924,ORD03701,,Suasana tradisional yang bersih dan nyaman
+FB0925,ORD00358,5.0,Kopi talua enak dan hangat
+FB0926,ORD01830,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0927,ORD01845,5.0,Porsi pas dan harga terjangkau
+FB0928,ORD00704,4.0,Rendangnya empuk dan bumbunya meresap
+FB0929,ORD01604,3.0,Cukup enak tapi tempat agak ramai
+FB0930,ORD03043,5.0,Porsi pas dan harga terjangkau
+FB0931,ORD00915,5.0,Gulai tunjang kental dan lezat
+FB0932,ORD03275,5.0,Rendangnya empuk dan bumbunya meresap
+FB0933,ORD02500,5.0,Suasana tradisional yang bersih dan nyaman
+FB0934,ORD01157,5.0,"Teh talua favorit, wajib coba"
+FB0935,ORD01956,4.0,Pelayanan ramah dan tempatnya nyaman
+FB0936,ORD00063,4.0,Gulai tunjang kental dan lezat
+FB0937,ORD01840,5.0,Gulai tunjang kental dan lezat
+FB0938,ORD02090,5.0,"Teh talua favorit, wajib coba"
+FB0939,ORD02571,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0940,ORD03984,5.0,"Teh talua favorit, wajib coba"
+FB0941,ORD03796,4.0,Gulai tunjang kental dan lezat
+FB0942,ORD03443,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0943,ORD00599,5.0,Makanan datang cepat dan masih panas
+FB0944,ORD03140,4.0,Makanan datang cepat dan masih panas
+FB0945,ORD03724,3.0,"Lumayan, rasanya standar"
+FB0946,ORD03781,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0947,ORD03932,5.0,Gulai tunjang kental dan lezat
+FB0948,ORD00551,5.0,Rendangnya empuk dan bumbunya meresap
+FB0949,ORD00186,4.0,"Teh talua favorit, wajib coba"
+FB0950,ORD03831,4.0,Kopi talua enak dan hangat
+FB0951,ORD00441,5.0,Porsi pas dan harga terjangkau
+FB0952,ORD00707,5.0,Rendangnya empuk dan bumbunya meresap
+FB0953,ORD03816,3.0,"Rasa oke, pelayanan biasa saja"
+FB0954,ORD01957,4.0,"Teh talua favorit, wajib coba"
+FB0955,ORD03473,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0956,ORD01907,5.0,Gulai tunjang kental dan lezat
+FB0957,ORD00595,5.0,Porsi pas dan harga terjangkau
+FB0958,ORD01132,4.0,Gulai tunjang kental dan lezat
+FB0959,ORD02302,4.0,"Teh talua favorit, wajib coba"
+FB0960,ORD00302,,Rendangnya empuk dan bumbunya meresap
+FB0961,ORD01182,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0962,ORD03339,4.0,Rendangnya empuk dan bumbunya meresap
+FB0963,ORD03756,4.0,Makanan datang cepat dan masih panas
+FB0964,ORD02088,5.0,Pelayanan ramah dan tempatnya nyaman
+FB0965,ORD03864,5.0,"Teh talua favorit, wajib coba"
+FB0966,ORD02896,5.0,Gulai tunjang kental dan lezat
+FB0967,ORD00187,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0968,ORD01115,5.0,Kopi talua enak dan hangat
+FB0969,ORD01336,3.0,Cukup enak tapi tempat agak ramai
+FB0970,ORD01675,5.0,Suasana tradisional yang bersih dan nyaman
+FB0971,ORD00944,5.0,Kopi talua enak dan hangat
+FB0972,ORD01864,4.0,"Rasanya otentik, mirip masakan rumah"
+FB0973,ORD03106,5.0,Suasana tradisional yang bersih dan nyaman
+FB0974,ORD03672,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0975,ORD00387,2.0,Dendeng balado agak keras dan lambat disajikan
+FB0976,ORD01136,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0977,ORD01763,4.0,"Teh talua favorit, wajib coba"
+FB0978,ORD00969,5.0,"Teh talua favorit, wajib coba"
+FB0979,ORD00758,,Porsi pas dan harga terjangkau
+FB0980,ORD00621,3.0,"Tidak buruk, mungkin kembali lagi"
+FB0981,ORD02424,4.0,Makanan datang cepat dan masih panas
+FB0982,ORD01092,5.0,"Rasanya otentik, mirip masakan rumah"
+FB0983,ORD02572,5.0,Kopi talua enak dan hangat
+FB0984,ORD02468,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0985,ORD01179,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0986,ORD01917,5.0,Makanan datang cepat dan masih panas
+FB0987,ORD02485,5.0,"Teh talua favorit, wajib coba"
+FB0988,ORD00150,4.0,Makanan datang cepat dan masih panas
+FB0989,ORD03359,4.0,Rendangnya empuk dan bumbunya meresap
+FB0990,ORD01844,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0991,ORD00511,5.0,"Teh talua favorit, wajib coba"
+FB0992,ORD00691,5.0,Gulai tunjang kental dan lezat
+FB0993,ORD02274,5.0,Gulai tunjang kental dan lezat
+FB0994,ORD02341,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0995,ORD00208,4.0,Gulai tunjang kental dan lezat
+FB0996,ORD01732,,Rendangnya empuk dan bumbunya meresap
+FB0997,ORD00680,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB0998,ORD00490,4.0,Gulai tunjang kental dan lezat
+FB0999,ORD01572,5.0,Kopi talua enak dan hangat
+FB1000,ORD01519,5.0,"Teh talua favorit, wajib coba"
+FB1001,ORD00788,5.0,Rendangnya empuk dan bumbunya meresap
+FB1002,ORD01364,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1003,ORD02856,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1004,ORD03558,,Suasana tradisional yang bersih dan nyaman
+FB1005,ORD02952,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1006,ORD00076,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1007,ORD01388,5.0,Kopi talua enak dan hangat
+FB1008,ORD01829,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1009,ORD03697,5.0,Kopi talua enak dan hangat
+FB1010,ORD03278,5.0,"Teh talua favorit, wajib coba"
+FB1011,ORD00205,4.0,Kopi talua enak dan hangat
+FB1012,ORD00555,5.0,"Teh talua favorit, wajib coba"
+FB1013,ORD01611,5.0,Porsi pas dan harga terjangkau
+FB1014,ORD00908,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1015,ORD02442,5.0,Makanan datang cepat dan masih panas
+FB1016,ORD02342,5.0,Makanan datang cepat dan masih panas
+FB1017,ORD03621,3.0,"Lumayan, rasanya standar"
+FB1018,ORD01722,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1019,ORD03165,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1020,ORD00238,4.0,Kopi talua enak dan hangat
+FB1021,ORD00843,4.0,Porsi pas dan harga terjangkau
+FB1022,ORD00874,4.0,Gulai tunjang kental dan lezat
+FB1023,ORD00578,5.0,"Teh talua favorit, wajib coba"
+FB1024,ORD00604,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1025,ORD03010,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1026,ORD00942,4.0,Porsi pas dan harga terjangkau
+FB1027,ORD00655,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1028,ORD01939,4.0,"Teh talua favorit, wajib coba"
+FB1029,ORD00172,4.0,Makanan datang cepat dan masih panas
+FB1030,ORD02036,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1031,ORD03795,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1032,ORD01547,5.0,Rendangnya empuk dan bumbunya meresap
+FB1033,ORD02664,5.0,Suasana tradisional yang bersih dan nyaman
+FB1034,ORD00962,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1035,ORD01778,4.0,Rendangnya empuk dan bumbunya meresap
+FB1036,ORD00570,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1037,ORD01251,5.0,Porsi pas dan harga terjangkau
+FB1038,ORD01156,5.0,Makanan datang cepat dan masih panas
+FB1039,ORD01247,5.0,Kopi talua enak dan hangat
+FB1040,ORD02084,5.0,Porsi pas dan harga terjangkau
+FB1041,ORD00635,3.0,"Lumayan, rasanya standar"
+FB1042,ORD02196,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1043,ORD03664,5.0,Kopi talua enak dan hangat
+FB1044,ORD03239,5.0,Makanan datang cepat dan masih panas
+FB1045,ORD02727,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1046,ORD00771,5.0,Porsi pas dan harga terjangkau
+FB1047,ORD00662,4.0,Rendangnya empuk dan bumbunya meresap
+FB1048,ORD03957,5.0,Rendangnya empuk dan bumbunya meresap
+FB1049,ORD01953,5.0,Makanan datang cepat dan masih panas
+FB1050,ORD01814,5.0,Gulai tunjang kental dan lezat
+FB1051,ORD01449,4.0,Makanan datang cepat dan masih panas
+FB1052,ORD00054,5.0,"Teh talua favorit, wajib coba"
+FB1053,ORD03408,5.0,Suasana tradisional yang bersih dan nyaman
+FB1054,ORD00958,5.0,"Teh talua favorit, wajib coba"
+FB1055,ORD03566,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1056,ORD00785,4.0,Suasana tradisional yang bersih dan nyaman
+FB1057,ORD01800,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1058,ORD02969,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1059,ORD02064,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1060,ORD02303,5.0,Gulai tunjang kental dan lezat
+FB1061,ORD02019,5.0,Makanan datang cepat dan masih panas
+FB1062,ORD01484,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1063,ORD01443,4.0,Kopi talua enak dan hangat
+FB1064,ORD03297,5.0,Makanan datang cepat dan masih panas
+FB1065,ORD02262,4.0,Makanan datang cepat dan masih panas
+FB1066,ORD02438,4.0,Gulai tunjang kental dan lezat
+FB1067,ORD03681,5.0,Makanan datang cepat dan masih panas
+FB1068,ORD02661,4.0,"Teh talua favorit, wajib coba"
+FB1069,ORD02983,4.0,Makanan datang cepat dan masih panas
+FB1070,ORD02768,4.0,Kopi talua enak dan hangat
+FB1071,ORD01110,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1072,ORD03856,5.0,"Teh talua favorit, wajib coba"
+FB1073,ORD01895,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1074,ORD02445,4.0,Rendangnya empuk dan bumbunya meresap
+FB1075,ORD03607,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1076,ORD03026,5.0,Rendangnya empuk dan bumbunya meresap
+FB1077,ORD02043,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1078,ORD01416,4.0,Makanan datang cepat dan masih panas
+FB1079,ORD03091,5.0,Makanan datang cepat dan masih panas
+FB1080,ORD02764,5.0,"Teh talua favorit, wajib coba"
+FB1081,ORD03583,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1082,ORD01623,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1083,ORD02310,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1084,ORD03951,4.0,Porsi pas dan harga terjangkau
+FB1085,ORD03141,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1086,ORD02973,5.0,"Teh talua favorit, wajib coba"
+FB1087,ORD01208,4.0,Gulai tunjang kental dan lezat
+FB1088,ORD00901,5.0,Gulai tunjang kental dan lezat
+FB1089,ORD00963,5.0,Suasana tradisional yang bersih dan nyaman
+FB1090,ORD01035,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1091,ORD03217,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1092,ORD01302,4.0,Gulai tunjang kental dan lezat
+FB1093,ORD01809,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1094,ORD00220,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1095,ORD01636,5.0,Rendangnya empuk dan bumbunya meresap
+FB1096,ORD00066,5.0,Porsi pas dan harga terjangkau
+FB1097,ORD01680,3.0,"Tidak buruk, mungkin kembali lagi"
+FB1098,ORD03504,4.0,Kopi talua enak dan hangat
+FB1099,ORD03898,4.0,Rendangnya empuk dan bumbunya meresap
+FB1100,ORD01412,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1101,ORD00794,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1102,ORD02093,5.0,Suasana tradisional yang bersih dan nyaman
+FB1103,ORD01617,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1104,ORD01119,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1105,ORD01596,4.0,Suasana tradisional yang bersih dan nyaman
+FB1106,ORD02023,5.0,Kopi talua enak dan hangat
+FB1107,ORD01980,5.0,Makanan datang cepat dan masih panas
+FB1108,ORD02724,,Makanan datang cepat dan masih panas
+FB1109,ORD00605,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1110,ORD01257,5.0,Gulai tunjang kental dan lezat
+FB1111,ORD01166,4.0,Rendangnya empuk dan bumbunya meresap
+FB1112,ORD00977,3.0,"Lumayan, rasanya standar"
+FB1113,ORD01121,5.0,Rendangnya empuk dan bumbunya meresap
+FB1114,ORD00197,5.0,Makanan datang cepat dan masih panas
+FB1115,ORD01751,5.0,Rendangnya empuk dan bumbunya meresap
+FB1116,ORD02312,5.0,Gulai tunjang kental dan lezat
+FB1117,ORD02681,5.0,Makanan datang cepat dan masih panas
+FB1118,ORD01876,5.0,Makanan datang cepat dan masih panas
+FB1119,ORD03822,4.0,Porsi pas dan harga terjangkau
+FB1120,ORD03673,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1121,ORD00237,4.0,Porsi pas dan harga terjangkau
+FB1122,ORD01570,5.0,Makanan datang cepat dan masih panas
+FB1123,ORD00558,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1124,ORD01920,5.0,Gulai tunjang kental dan lezat
+FB1125,ORD03828,5.0,Porsi pas dan harga terjangkau
+FB1126,ORD00725,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1127,ORD01494,5.0,Porsi pas dan harga terjangkau
+FB1128,ORD02731,4.0,"Teh talua favorit, wajib coba"
+FB1129,ORD03686,,Porsi pas dan harga terjangkau
+FB1130,ORD03628,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1131,ORD01901,5.0,Makanan datang cepat dan masih panas
+FB1132,ORD01077,5.0,"Teh talua favorit, wajib coba"
+FB1133,ORD00218,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1134,ORD03337,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1135,ORD00588,4.0,Makanan datang cepat dan masih panas
+FB1136,ORD00328,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1137,ORD00624,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1138,ORD00244,5.0,Makanan datang cepat dan masih panas
+FB1139,ORD01803,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1140,ORD02683,5.0,Kopi talua enak dan hangat
+FB1141,ORD03399,3.0,Cukup enak tapi tempat agak ramai
+FB1142,ORD01372,4.0,Makanan datang cepat dan masih panas
+FB1143,ORD00119,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1144,ORD02354,3.0,Cukup enak tapi tempat agak ramai
+FB1145,ORD01130,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1146,ORD02749,5.0,Rendangnya empuk dan bumbunya meresap
+FB1147,ORD01965,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1148,ORD01234,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1149,ORD02456,4.0,Gulai tunjang kental dan lezat
+FB1150,ORD00491,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1151,ORD02082,5.0,"Teh talua favorit, wajib coba"
+FB1152,ORD03521,5.0,Rendangnya empuk dan bumbunya meresap
+FB1153,ORD01790,5.0,"Teh talua favorit, wajib coba"
+FB1154,ORD02387,,Suasana tradisional yang bersih dan nyaman
+FB1155,ORD01556,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1156,ORD00378,5.0,Kopi talua enak dan hangat
+FB1157,ORD00144,4.0,"Teh talua favorit, wajib coba"
+FB1158,ORD01178,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1159,ORD01196,3.0,Cukup enak tapi tempat agak ramai
+FB1160,ORD03666,4.0,Makanan datang cepat dan masih panas
+FB1161,ORD01093,4.0,Rendangnya empuk dan bumbunya meresap
+FB1162,ORD03320,5.0,Suasana tradisional yang bersih dan nyaman
+FB1163,ORD00026,5.0,Suasana tradisional yang bersih dan nyaman
+FB1164,ORD01793,4.0,Kopi talua enak dan hangat
+FB1165,ORD03736,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1166,ORD02288,4.0,Makanan datang cepat dan masih panas
+FB1167,ORD00723,,"Teh talua favorit, wajib coba"
+FB1168,ORD00439,5.0,Kopi talua enak dan hangat
+FB1169,ORD02244,5.0,Gulai tunjang kental dan lezat
+FB1170,ORD00479,5.0,Rendangnya empuk dan bumbunya meresap
+FB1171,ORD01107,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1172,ORD00095,5.0,Kopi talua enak dan hangat
+FB1173,ORD00296,5.0,Gulai tunjang kental dan lezat
+FB1174,ORD01628,2.0,Dendeng balado agak keras dan lambat disajikan
+FB1175,ORD01560,4.0,Makanan datang cepat dan masih panas
+FB1176,ORD02353,4.0,Makanan datang cepat dan masih panas
+FB1177,ORD03797,5.0,Suasana tradisional yang bersih dan nyaman
+FB1178,ORD02467,5.0,Suasana tradisional yang bersih dan nyaman
+FB1179,ORD00893,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1180,ORD00556,5.0,Kopi talua enak dan hangat
+FB1181,ORD03254,3.0,"Lumayan, rasanya standar"
+FB1182,ORD03510,5.0,Kopi talua enak dan hangat
+FB1183,ORD02140,5.0,"Teh talua favorit, wajib coba"
+FB1184,ORD03161,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1185,ORD03318,5.0,Gulai tunjang kental dan lezat
+FB1186,ORD02807,5.0,Suasana tradisional yang bersih dan nyaman
+FB1187,ORD03467,5.0,Kopi talua enak dan hangat
+FB1188,ORD03938,4.0,Makanan datang cepat dan masih panas
+FB1189,ORD01457,4.0,Suasana tradisional yang bersih dan nyaman
+FB1190,ORD01598,4.0,Porsi pas dan harga terjangkau
+FB1191,ORD03620,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1192,ORD03907,5.0,Porsi pas dan harga terjangkau
+FB1193,ORD01268,4.0,Suasana tradisional yang bersih dan nyaman
+FB1194,ORD00979,4.0,"Teh talua favorit, wajib coba"
+FB1195,ORD03846,5.0,"Teh talua favorit, wajib coba"
+FB1196,ORD02589,5.0,Gulai tunjang kental dan lezat
+FB1197,ORD02216,,Makanan datang cepat dan masih panas
+FB1198,ORD03268,5.0,Rendangnya empuk dan bumbunya meresap
+FB1199,ORD00923,4.0,Kopi talua enak dan hangat
+FB1200,ORD03146,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1201,ORD00712,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1202,ORD03571,4.0,Gulai tunjang kental dan lezat
+FB1203,ORD00432,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1204,ORD00818,4.0,Makanan datang cepat dan masih panas
+FB1205,ORD02190,4.0,Rendangnya empuk dan bumbunya meresap
+FB1206,ORD01394,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1207,ORD02193,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1208,ORD03070,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1209,ORD03944,5.0,Porsi pas dan harga terjangkau
+FB1210,ORD02137,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1211,ORD00286,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1212,ORD01734,5.0,Kopi talua enak dan hangat
+FB1213,ORD00544,5.0,Kopi talua enak dan hangat
+FB1214,ORD00545,4.0,Rendangnya empuk dan bumbunya meresap
+FB1215,ORD02594,4.0,Suasana tradisional yang bersih dan nyaman
+FB1216,ORD00365,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1217,ORD03322,5.0,Suasana tradisional yang bersih dan nyaman
+FB1218,ORD02181,4.0,Rendangnya empuk dan bumbunya meresap
+FB1219,ORD03138,5.0,Rendangnya empuk dan bumbunya meresap
+FB1220,ORD01508,4.0,"Teh talua favorit, wajib coba"
+FB1221,ORD00677,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1222,ORD01411,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1223,ORD03446,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1224,ORD03702,5.0,Kopi talua enak dan hangat
+FB1225,ORD03027,4.0,Porsi pas dan harga terjangkau
+FB1226,ORD03876,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1227,ORD03906,4.0,Kopi talua enak dan hangat
+FB1228,ORD01877,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1229,ORD00178,5.0,Suasana tradisional yang bersih dan nyaman
+FB1230,ORD03708,5.0,Rendangnya empuk dan bumbunya meresap
+FB1231,ORD01000,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1232,ORD00982,4.0,Rendangnya empuk dan bumbunya meresap
+FB1233,ORD00481,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1234,ORD02754,5.0,Kopi talua enak dan hangat
+FB1235,ORD00343,5.0,Rendangnya empuk dan bumbunya meresap
+FB1236,ORD01609,4.0,Kopi talua enak dan hangat
+FB1237,ORD02259,5.0,Porsi pas dan harga terjangkau
+FB1238,ORD00384,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1239,ORD03454,5.0,Porsi pas dan harga terjangkau
+FB1240,ORD03020,4.0,"Teh talua favorit, wajib coba"
+FB1241,ORD02188,,Suasana tradisional yang bersih dan nyaman
+FB1242,ORD02861,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1243,ORD00801,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1244,ORD02540,4.0,Gulai tunjang kental dan lezat
+FB1245,ORD03909,5.0,Kopi talua enak dan hangat
+FB1246,ORD03145,4.0,Kopi talua enak dan hangat
+FB1247,ORD00518,5.0,Gulai tunjang kental dan lezat
+FB1248,ORD01281,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1249,ORD01477,5.0,"Teh talua favorit, wajib coba"
+FB1250,ORD00454,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1251,ORD00382,5.0,Suasana tradisional yang bersih dan nyaman
+FB1252,ORD01932,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1253,ORD00290,5.0,Rendangnya empuk dan bumbunya meresap
+FB1254,ORD02642,,"Rasa oke, pelayanan biasa saja"
+FB1255,ORD03730,4.0,Suasana tradisional yang bersih dan nyaman
+FB1256,ORD01643,5.0,Makanan datang cepat dan masih panas
+FB1257,ORD00426,4.0,Rendangnya empuk dan bumbunya meresap
+FB1258,ORD02330,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1259,ORD01311,5.0,Porsi pas dan harga terjangkau
+FB1260,ORD03495,5.0,"Teh talua favorit, wajib coba"
+FB1261,ORD00878,4.0,"Teh talua favorit, wajib coba"
+FB1262,ORD01855,5.0,"Teh talua favorit, wajib coba"
+FB1263,ORD01730,4.0,Makanan datang cepat dan masih panas
+FB1264,ORD02076,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1265,ORD02242,4.0,Makanan datang cepat dan masih panas
+FB1266,ORD01981,5.0,Porsi pas dan harga terjangkau
+FB1267,ORD03350,4.0,Porsi pas dan harga terjangkau
+FB1268,ORD01849,4.0,"Teh talua favorit, wajib coba"
+FB1269,ORD03965,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1270,ORD00889,4.0,"Teh talua favorit, wajib coba"
+FB1271,ORD03230,4.0,Gulai tunjang kental dan lezat
+FB1272,ORD00085,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1273,ORD00981,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1274,ORD00209,4.0,Gulai tunjang kental dan lezat
+FB1275,ORD01659,4.0,"Teh talua favorit, wajib coba"
+FB1276,ORD01573,5.0,"Teh talua favorit, wajib coba"
+FB1277,ORD00832,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1278,ORD02887,4.0,Gulai tunjang kental dan lezat
+FB1279,ORD01914,5.0,Porsi pas dan harga terjangkau
+FB1280,ORD01712,5.0,Suasana tradisional yang bersih dan nyaman
+FB1281,ORD00242,5.0,Suasana tradisional yang bersih dan nyaman
+FB1282,ORD01370,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1283,ORD01942,5.0,Porsi pas dan harga terjangkau
+FB1284,ORD02745,4.0,Kopi talua enak dan hangat
+FB1285,ORD02225,5.0,Rendangnya empuk dan bumbunya meresap
+FB1286,ORD02248,4.0,Makanan datang cepat dan masih panas
+FB1287,ORD01429,5.0,Rendangnya empuk dan bumbunya meresap
+FB1288,ORD01852,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1289,ORD02486,5.0,Suasana tradisional yang bersih dan nyaman
+FB1290,ORD03820,5.0,Makanan datang cepat dan masih panas
+FB1291,ORD01187,5.0,Makanan datang cepat dan masih panas
+FB1292,ORD03563,4.0,Kopi talua enak dan hangat
+FB1293,ORD00201,4.0,Kopi talua enak dan hangat
+FB1294,ORD00112,5.0,Kopi talua enak dan hangat
+FB1295,ORD02959,5.0,Gulai tunjang kental dan lezat
+FB1296,ORD01789,5.0,Gulai tunjang kental dan lezat
+FB1297,ORD01346,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1298,ORD02998,5.0,"Teh talua favorit, wajib coba"
+FB1299,ORD01595,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1300,ORD03042,5.0,Porsi pas dan harga terjangkau
+FB1301,ORD02202,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1302,ORD02984,5.0,Makanan datang cepat dan masih panas
+FB1303,ORD03049,5.0,Kopi talua enak dan hangat
+FB1304,ORD03301,5.0,Kopi talua enak dan hangat
+FB1305,ORD02876,5.0,Makanan datang cepat dan masih panas
+FB1306,ORD01744,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1307,ORD02422,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1308,ORD01861,4.0,Suasana tradisional yang bersih dan nyaman
+FB1309,ORD03902,4.0,Rendangnya empuk dan bumbunya meresap
+FB1310,ORD02477,4.0,Suasana tradisional yang bersih dan nyaman
+FB1311,ORD03234,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1312,ORD03513,5.0,Gulai tunjang kental dan lezat
+FB1313,ORD01032,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1314,ORD00483,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1315,ORD03388,3.0,"Rasa oke, pelayanan biasa saja"
+FB1316,ORD03362,5.0,Gulai tunjang kental dan lezat
+FB1317,ORD03209,5.0,Gulai tunjang kental dan lezat
+FB1318,ORD02157,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1319,ORD01283,4.0,Gulai tunjang kental dan lezat
+FB1320,ORD03574,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1321,ORD02273,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1322,ORD00222,5.0,Suasana tradisional yang bersih dan nyaman
+FB1323,ORD01076,4.0,"Teh talua favorit, wajib coba"
+FB1324,ORD03873,5.0,Kopi talua enak dan hangat
+FB1325,ORD00937,5.0,Porsi pas dan harga terjangkau
+FB1326,ORD01616,4.0,Rendangnya empuk dan bumbunya meresap
+FB1327,ORD01625,4.0,Gulai tunjang kental dan lezat
+FB1328,ORD00770,4.0,Porsi pas dan harga terjangkau
+FB1329,ORD03514,4.0,Gulai tunjang kental dan lezat
+FB1330,ORD03094,,Porsi pas dan harga terjangkau
+FB1331,ORD02670,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1332,ORD01253,5.0,"Teh talua favorit, wajib coba"
+FB1333,ORD00530,5.0,Rendangnya empuk dan bumbunya meresap
+FB1334,ORD00620,5.0,"Teh talua favorit, wajib coba"
+FB1335,ORD03560,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1336,ORD01019,5.0,Porsi pas dan harga terjangkau
+FB1337,ORD02024,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1338,ORD03519,5.0,Makanan datang cepat dan masih panas
+FB1339,ORD00539,4.0,Rendangnya empuk dan bumbunya meresap
+FB1340,ORD03766,3.0,"Rasa oke, pelayanan biasa saja"
+FB1341,ORD00796,4.0,"Teh talua favorit, wajib coba"
+FB1342,ORD03139,5.0,Porsi pas dan harga terjangkau
+FB1343,ORD02750,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1344,ORD00440,5.0,Makanan datang cepat dan masih panas
+FB1345,ORD00132,4.0,Suasana tradisional yang bersih dan nyaman
+FB1346,ORD02812,5.0,"Teh talua favorit, wajib coba"
+FB1347,ORD03367,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1348,ORD03789,5.0,Porsi pas dan harga terjangkau
+FB1349,ORD00850,5.0,Porsi pas dan harga terjangkau
+FB1350,ORD00108,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1351,ORD03516,5.0,Kopi talua enak dan hangat
+FB1352,ORD01331,5.0,"Teh talua favorit, wajib coba"
+FB1353,ORD03693,5.0,Suasana tradisional yang bersih dan nyaman
+FB1354,ORD03815,4.0,Makanan datang cepat dan masih panas
+FB1355,ORD03493,5.0,Makanan datang cepat dan masih panas
+FB1356,ORD01146,,Pelayanan ramah dan tempatnya nyaman
+FB1357,ORD02074,4.0,Makanan datang cepat dan masih panas
+FB1358,ORD02940,5.0,Rendangnya empuk dan bumbunya meresap
+FB1359,ORD03193,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1360,ORD03122,5.0,Suasana tradisional yang bersih dan nyaman
+FB1361,ORD01402,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1362,ORD01525,5.0,Suasana tradisional yang bersih dan nyaman
+FB1363,ORD03310,3.0,"Lumayan, rasanya standar"
+FB1364,ORD03845,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1365,ORD01020,5.0,Makanan datang cepat dan masih panas
+FB1366,ORD00475,4.0,Suasana tradisional yang bersih dan nyaman
+FB1367,ORD02968,5.0,"Teh talua favorit, wajib coba"
+FB1368,ORD02957,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1369,ORD03835,4.0,Gulai tunjang kental dan lezat
+FB1370,ORD00399,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1371,ORD03728,4.0,Makanan datang cepat dan masih panas
+FB1372,ORD02009,5.0,Porsi pas dan harga terjangkau
+FB1373,ORD02903,,Makanan datang cepat dan masih panas
+FB1374,ORD01049,4.0,Gulai tunjang kental dan lezat
+FB1375,ORD02906,4.0,Makanan datang cepat dan masih panas
+FB1376,ORD03989,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1377,ORD00688,4.0,Gulai tunjang kental dan lezat
+FB1378,ORD01641,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1379,ORD01565,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1380,ORD03623,5.0,Makanan datang cepat dan masih panas
+FB1381,ORD02822,,Pelayanan ramah dan tempatnya nyaman
+FB1382,ORD02993,5.0,Rendangnya empuk dan bumbunya meresap
+FB1383,ORD03128,5.0,Rendangnya empuk dan bumbunya meresap
+FB1384,ORD03154,5.0,Makanan datang cepat dan masih panas
+FB1385,ORD02209,4.0,Rendangnya empuk dan bumbunya meresap
+FB1386,ORD00879,5.0,Rendangnya empuk dan bumbunya meresap
+FB1387,ORD00565,4.0,"Teh talua favorit, wajib coba"
+FB1388,ORD00099,5.0,Rendangnya empuk dan bumbunya meresap
+FB1389,ORD02548,4.0,Suasana tradisional yang bersih dan nyaman
+FB1390,ORD01937,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1391,ORD01242,3.0,Cukup enak tapi tempat agak ramai
+FB1392,ORD01145,4.0,"Teh talua favorit, wajib coba"
+FB1393,ORD02674,5.0,Porsi pas dan harga terjangkau
+FB1394,ORD01706,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1395,ORD02250,5.0,Porsi pas dan harga terjangkau
+FB1396,ORD02517,5.0,Porsi pas dan harga terjangkau
+FB1397,ORD02489,5.0,Makanan datang cepat dan masih panas
+FB1398,ORD01719,5.0,Suasana tradisional yang bersih dan nyaman
+FB1399,ORD01088,4.0,Rendangnya empuk dan bumbunya meresap
+FB1400,ORD02828,4.0,Gulai tunjang kental dan lezat
+FB1401,ORD02574,4.0,Gulai tunjang kental dan lezat
+FB1402,ORD00935,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1403,ORD01569,4.0,Porsi pas dan harga terjangkau
+FB1404,ORD00249,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1405,ORD01468,5.0,Kopi talua enak dan hangat
+FB1406,ORD01720,4.0,Porsi pas dan harga terjangkau
+FB1407,ORD01177,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1408,ORD02600,3.0,Cukup enak tapi tempat agak ramai
+FB1409,ORD02725,4.0,"Teh talua favorit, wajib coba"
+FB1410,ORD00173,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1411,ORD02291,5.0,Rendangnya empuk dan bumbunya meresap
+FB1412,ORD01781,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1413,ORD00265,3.0,"Lumayan, rasanya standar"
+FB1414,ORD01716,5.0,Makanan datang cepat dan masih panas
+FB1415,ORD02392,5.0,Porsi pas dan harga terjangkau
+FB1416,ORD02443,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1417,ORD00967,5.0,Gulai tunjang kental dan lezat
+FB1418,ORD03315,,Makanan datang cepat dan masih panas
+FB1419,ORD01703,5.0,"Teh talua favorit, wajib coba"
+FB1420,ORD02008,4.0,Suasana tradisional yang bersih dan nyaman
+FB1421,ORD01717,4.0,Makanan datang cepat dan masih panas
+FB1422,ORD03941,3.0,"Lumayan, rasanya standar"
+FB1423,ORD02227,4.0,Porsi pas dan harga terjangkau
+FB1424,ORD02226,4.0,Kopi talua enak dan hangat
+FB1425,ORD01131,4.0,"Teh talua favorit, wajib coba"
+FB1426,ORD03185,5.0,Kopi talua enak dan hangat
+FB1427,ORD01880,5.0,Makanan datang cepat dan masih panas
+FB1428,ORD01226,,"Rasanya otentik, mirip masakan rumah"
+FB1429,ORD00616,,Makanan datang cepat dan masih panas
+FB1430,ORD00703,3.0,"Tidak buruk, mungkin kembali lagi"
+FB1431,ORD00047,4.0,Porsi pas dan harga terjangkau
+FB1432,ORD03579,4.0,Makanan datang cepat dan masih panas
+FB1433,ORD02562,3.0,"Lumayan, rasanya standar"
+FB1434,ORD02189,5.0,Gulai tunjang kental dan lezat
+FB1435,ORD01884,5.0,Suasana tradisional yang bersih dan nyaman
+FB1436,ORD00256,5.0,Kopi talua enak dan hangat
+FB1437,ORD01167,5.0,Kopi talua enak dan hangat
+FB1438,ORD01389,4.0,Gulai tunjang kental dan lezat
+FB1439,ORD01566,,Pelayanan ramah dan tempatnya nyaman
+FB1440,ORD03617,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1441,ORD03746,5.0,Suasana tradisional yang bersih dan nyaman
+FB1442,ORD00274,3.0,"Tidak buruk, mungkin kembali lagi"
+FB1443,ORD01549,5.0,"Teh talua favorit, wajib coba"
+FB1444,ORD03061,,"Teh talua favorit, wajib coba"
+FB1445,ORD02757,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1446,ORD02657,4.0,Rendangnya empuk dan bumbunya meresap
+FB1447,ORD00867,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1448,ORD03072,5.0,Suasana tradisional yang bersih dan nyaman
+FB1449,ORD01615,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1450,ORD03961,5.0,Rendangnya empuk dan bumbunya meresap
+FB1451,ORD01562,5.0,Porsi pas dan harga terjangkau
+FB1452,ORD00355,5.0,Suasana tradisional yang bersih dan nyaman
+FB1453,ORD03502,5.0,Rendangnya empuk dan bumbunya meresap
+FB1454,ORD00777,4.0,Gulai tunjang kental dan lezat
+FB1455,ORD02394,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1456,ORD00500,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1457,ORD01612,5.0,Porsi pas dan harga terjangkau
+FB1458,ORD03397,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1459,ORD03557,5.0,Makanan datang cepat dan masih panas
+FB1460,ORD00812,4.0,Rendangnya empuk dan bumbunya meresap
+FB1461,ORD03428,3.0,Cukup enak tapi tempat agak ramai
+FB1462,ORD02383,4.0,Suasana tradisional yang bersih dan nyaman
+FB1463,ORD03389,5.0,Gulai tunjang kental dan lezat
+FB1464,ORD03202,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1465,ORD02591,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1466,ORD02933,4.0,"Teh talua favorit, wajib coba"
+FB1467,ORD01671,4.0,"Teh talua favorit, wajib coba"
+FB1468,ORD03974,4.0,Porsi pas dan harga terjangkau
+FB1469,ORD02624,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1470,ORD02817,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1471,ORD02850,5.0,Makanan datang cepat dan masih panas
+FB1472,ORD01319,5.0,"Teh talua favorit, wajib coba"
+FB1473,ORD03886,5.0,Kopi talua enak dan hangat
+FB1474,ORD01170,5.0,Suasana tradisional yang bersih dan nyaman
+FB1475,ORD00650,5.0,Suasana tradisional yang bersih dan nyaman
+FB1476,ORD00362,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1477,ORD02083,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1478,ORD02545,4.0,Makanan datang cepat dan masih panas
+FB1479,ORD03585,4.0,Porsi pas dan harga terjangkau
+FB1480,ORD01017,5.0,Gulai tunjang kental dan lezat
+FB1481,ORD01480,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1482,ORD03441,5.0,Gulai tunjang kental dan lezat
+FB1483,ORD03531,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1484,ORD00948,5.0,Porsi pas dan harga terjangkau
+FB1485,ORD02499,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1486,ORD00656,4.0,Porsi pas dan harga terjangkau
+FB1487,ORD03535,4.0,Suasana tradisional yang bersih dan nyaman
+FB1488,ORD00464,4.0,Kopi talua enak dan hangat
+FB1489,ORD00641,4.0,Suasana tradisional yang bersih dan nyaman
+FB1490,ORD02094,4.0,Kopi talua enak dan hangat
+FB1491,ORD03611,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1492,ORD02728,4.0,Porsi pas dan harga terjangkau
+FB1493,ORD02175,3.0,"Lumayan, rasanya standar"
+FB1494,ORD01944,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1495,ORD03393,5.0,Makanan datang cepat dan masih panas
+FB1496,ORD01523,,Ayam pop-nya gurih dan sambalnya mantap
+FB1497,ORD01624,5.0,Rendangnya empuk dan bumbunya meresap
+FB1498,ORD03839,4.0,Gulai tunjang kental dan lezat
+FB1499,ORD00124,5.0,Porsi pas dan harga terjangkau
+FB1500,ORD01553,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1501,ORD00369,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1502,ORD01279,4.0,Porsi pas dan harga terjangkau
+FB1503,ORD00637,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1504,ORD03394,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1505,ORD02956,5.0,Rendangnya empuk dan bumbunya meresap
+FB1506,ORD02355,5.0,Suasana tradisional yang bersih dan nyaman
+FB1507,ORD03716,5.0,Makanan datang cepat dan masih panas
+FB1508,ORD02527,4.0,"Teh talua favorit, wajib coba"
+FB1509,ORD03760,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1510,ORD00064,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1511,ORD01969,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1512,ORD02078,,Makanan datang cepat dan masih panas
+FB1513,ORD03048,5.0,Suasana tradisional yang bersih dan nyaman
+FB1514,ORD01300,4.0,Suasana tradisional yang bersih dan nyaman
+FB1515,ORD03332,5.0,Kopi talua enak dan hangat
+FB1516,ORD02507,4.0,"Teh talua favorit, wajib coba"
+FB1517,ORD03636,4.0,Porsi pas dan harga terjangkau
+FB1518,ORD02388,5.0,Rendangnya empuk dan bumbunya meresap
+FB1519,ORD02543,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1520,ORD02021,4.0,"Teh talua favorit, wajib coba"
+FB1521,ORD03714,4.0,Kopi talua enak dan hangat
+FB1522,ORD00583,4.0,Gulai tunjang kental dan lezat
+FB1523,ORD00735,,Suasana tradisional yang bersih dan nyaman
+FB1524,ORD03244,3.0,"Tidak buruk, mungkin kembali lagi"
+FB1525,ORD00443,5.0,Suasana tradisional yang bersih dan nyaman
+FB1526,ORD01135,4.0,Makanan datang cepat dan masih panas
+FB1527,ORD01427,4.0,Suasana tradisional yang bersih dan nyaman
+FB1528,ORD00673,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1529,ORD00079,5.0,Rendangnya empuk dan bumbunya meresap
+FB1530,ORD02037,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1531,ORD01962,5.0,"Teh talua favorit, wajib coba"
+FB1532,ORD01672,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1533,ORD01044,3.0,"Lumayan, rasanya standar"
+FB1534,ORD00644,4.0,Rendangnya empuk dan bumbunya meresap
+FB1535,ORD03300,3.0,Cukup enak tapi tempat agak ramai
+FB1536,ORD02119,5.0,"Teh talua favorit, wajib coba"
+FB1537,ORD00576,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1538,ORD02886,4.0,Gulai tunjang kental dan lezat
+FB1539,ORD02932,5.0,Kopi talua enak dan hangat
+FB1540,ORD03550,4.0,Rendangnya empuk dan bumbunya meresap
+FB1541,ORD03707,3.0,Cukup enak tapi tempat agak ramai
+FB1542,ORD02552,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1543,ORD01036,4.0,Porsi pas dan harga terjangkau
+FB1544,ORD02096,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1545,ORD03129,5.0,Suasana tradisional yang bersih dan nyaman
+FB1546,ORD02062,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1547,ORD01451,4.0,Gulai tunjang kental dan lezat
+FB1548,ORD03890,5.0,Gulai tunjang kental dan lezat
+FB1549,ORD02246,5.0,Rendangnya empuk dan bumbunya meresap
+FB1550,ORD03976,5.0,"Teh talua favorit, wajib coba"
+FB1551,ORD02741,5.0,Kopi talua enak dan hangat
+FB1552,ORD02742,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1553,ORD00459,5.0,Kopi talua enak dan hangat
+FB1554,ORD00528,5.0,Gulai tunjang kental dan lezat
+FB1555,ORD01142,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1556,ORD00612,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1557,ORD02722,4.0,Rendangnya empuk dan bumbunya meresap
+FB1558,ORD00675,5.0,Makanan datang cepat dan masih panas
+FB1559,ORD01605,4.0,Makanan datang cepat dan masih panas
+FB1560,ORD03643,5.0,Rendangnya empuk dan bumbunya meresap
+FB1561,ORD03918,4.0,Gulai tunjang kental dan lezat
+FB1562,ORD02326,5.0,Porsi pas dan harga terjangkau
+FB1563,ORD03860,4.0,Rendangnya empuk dan bumbunya meresap
+FB1564,ORD02027,5.0,Kopi talua enak dan hangat
+FB1565,ORD01513,5.0,Suasana tradisional yang bersih dan nyaman
+FB1566,ORD02199,5.0,Rendangnya empuk dan bumbunya meresap
+FB1567,ORD00686,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1568,ORD00654,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1569,ORD00698,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1570,ORD01296,5.0,Porsi pas dan harga terjangkau
+FB1571,ORD01817,3.0,"Tidak buruk, mungkin kembali lagi"
+FB1572,ORD00502,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1573,ORD01919,5.0,Suasana tradisional yang bersih dan nyaman
+FB1574,ORD03721,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1575,ORD01881,5.0,Suasana tradisional yang bersih dan nyaman
+FB1576,ORD01520,5.0,Porsi pas dan harga terjangkau
+FB1577,ORD03763,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1578,ORD02575,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1579,ORD02384,4.0,Suasana tradisional yang bersih dan nyaman
+FB1580,ORD00890,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1581,ORD01272,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1582,ORD01235,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1583,ORD02192,5.0,Porsi pas dan harga terjangkau
+FB1584,ORD00553,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1585,ORD02660,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1586,ORD00055,5.0,Suasana tradisional yang bersih dan nyaman
+FB1587,ORD02558,5.0,"Teh talua favorit, wajib coba"
+FB1588,ORD00892,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1589,ORD02205,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1590,ORD01112,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1591,ORD00748,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1592,ORD02131,5.0,Porsi pas dan harga terjangkau
+FB1593,ORD02165,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1594,ORD02986,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1595,ORD03632,5.0,Makanan datang cepat dan masih panas
+FB1596,ORD02676,4.0,Rendangnya empuk dan bumbunya meresap
+FB1597,ORD03788,5.0,Porsi pas dan harga terjangkau
+FB1598,ORD02172,5.0,Makanan datang cepat dan masih panas
+FB1599,ORD02963,4.0,Suasana tradisional yang bersih dan nyaman
+FB1600,ORD03838,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1601,ORD02950,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1602,ORD03603,5.0,Suasana tradisional yang bersih dan nyaman
+FB1603,ORD03863,5.0,Rendangnya empuk dan bumbunya meresap
+FB1604,ORD03841,5.0,Porsi pas dan harga terjangkau
+FB1605,ORD01710,5.0,Gulai tunjang kental dan lezat
+FB1606,ORD01795,5.0,Porsi pas dan harga terjangkau
+FB1607,ORD02840,4.0,Porsi pas dan harga terjangkau
+FB1608,ORD01437,4.0,"Rasanya otentik, mirip masakan rumah"
+FB1609,ORD01453,4.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1610,ORD01241,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1611,ORD03767,5.0,Rendangnya empuk dan bumbunya meresap
+FB1612,ORD01534,4.0,Kopi talua enak dan hangat
+FB1613,ORD03260,,Rendangnya empuk dan bumbunya meresap
+FB1614,ORD03498,,Kopi talua enak dan hangat
+FB1615,ORD02327,5.0,"Rasanya otentik, mirip masakan rumah"
+FB1616,ORD00311,5.0,Pelayanan ramah dan tempatnya nyaman
+FB1617,ORD03304,4.0,Rendangnya empuk dan bumbunya meresap
+FB1618,ORD01312,4.0,Pelayanan ramah dan tempatnya nyaman
+FB1619,ORD02048,5.0,Porsi pas dan harga terjangkau
+FB1620,ORD00995,,Porsi pas dan harga terjangkau
+FB1621,ORD01665,5.0,"Teh talua favorit, wajib coba"
+FB1622,ORD02031,4.0,Rendangnya empuk dan bumbunya meresap
+FB1623,ORD02581,5.0,Ayam pop-nya gurih dan sambalnya mantap
+FB1624,ORD01874,5.0,Kopi talua enak dan hangat

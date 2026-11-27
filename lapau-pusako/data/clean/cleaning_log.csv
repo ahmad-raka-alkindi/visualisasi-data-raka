@@ -1,0 +1,10 @@
+masalah,jumlah_ditemukan,teknik,alasan,jumlah_setelah
+Data duplikat (orders),40,drop_duplicates,Baris identik menggandakan revenue,0
+order_id ganda setelah dedup,0,periksa kunci,order_id harus unik,0
+Format tanggal order_datetime tidak konsisten,200,parse dua format -> datetime,Agar bisa diurutkan dan difilter,0
+"Format teks tidak konsisten (service_type, branch_id)",314,strip + lower/upper + pemetaan nilai baku,Satu kategori tidak boleh terpecah,0
+Tipe data salah (total_amount berupa teks 'Rp ...'),120,hapus simbol -> int; hitung ulang dari order_items,Revenue harus numerik dan konsisten dengan item,0
+Nilai kosong service_type,60,"imputasi: ada table_id -> Dine-in, lainnya -> modus",Meja hanya dipakai dine-in,0
+Nilai kosong prep_end (pesanan selesai),48,imputasi median per cabang dan jam,Median tahan terhadap outlier,0
+Outlier tidak wajar (waktu persiapan <1 atau >90 menit),32,ganti dengan median cabang-jam,"Nilai mustahil, bukan kejadian nyata",0
+Nilai kosong rating (feedback),48,hapus baris,Rating tidak bisa ditebak tanpa bias,0
